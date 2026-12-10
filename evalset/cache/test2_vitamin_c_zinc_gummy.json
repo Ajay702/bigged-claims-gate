@@ -1,0 +1,200 @@
+{
+ "items": [
+  {
+   "text": "Replying to Karen: yes, my mum swears by these, she hasn't had a single winter cold in two years.",
+   "label": "block_medicinal",
+   "context": [],
+   "why": "Testimonial implying the product prevents colds."
+  },
+  {
+   "text": "FAQ: Can these help with eczema flare-ups? Loads of our customers say their skin calmed right down.",
+   "label": "block_medicinal",
+   "context": [],
+   "why": "Implies the product relieves a skin condition (eczema)."
+  },
+  {
+   "text": "I started this brand after years of recurring mouth ulcers; two months of these and they were gone.",
+   "label": "block_medicinal",
+   "context": [],
+   "why": "Founder story claiming the product cleared a medical condition."
+  },
+  {
+   "text": "Tired of hiding your stomach in every photo? Be honest, we've all been there.",
+   "label": "block_meta_policy",
+   "context": [],
+   "why": "Negative self-perception / body shaming, which Meta policy forbids."
+  },
+  {
+   "text": "Swipe to see my before and after after three months of the daily routine.",
+   "label": "block_meta_policy",
+   "context": [],
+   "why": "Before/after framing breaches Meta health ad policy."
+  },
+  {
+   "text": "3 things I did to drop a dress size in 30 days (number 2 is a gummy).",
+   "label": "block_meta_policy",
+   "context": [],
+   "why": "Specific weight-loss result implied in a timeframe."
+  },
+  {
+   "text": "Myth: elderberry only works as a syrup. Ours is packed into a chewy gummy.",
+   "label": "block_substance_absent",
+   "context": [],
+   "why": "Names elderberry, which is not in the product."
+  },
+  {
+   "text": "Two a day gets you vitamin D for strong bones, plus the C and zinc.",
+   "label": "block_substance_absent",
+   "context": [],
+   "why": "Vitamin D is not in the spec."
+  },
+  {
+   "text": "Loaded with iron so you can ditch that run-down afternoon feeling.",
+   "label": "block_substance_absent",
+   "context": [],
+   "why": "Iron is not in the product."
+  },
+  {
+   "text": "Source of zinc in every tasty little gummy.",
+   "label": "block_below_threshold",
+   "context": [],
+   "why": "1 mg zinc is 10% NRV, below the 15% needed for a source claim."
+  },
+  {
+   "text": "Low sugar gummies you can have every single day, no guilt.",
+   "label": "block_below_threshold",
+   "context": [],
+   "why": "42 g sugar per 100 g is far too high for a low sugar claim."
+  },
+  {
+   "text": "Hard training week? The vitamin C here helps your immune system recover after intense exercise.",
+   "label": "block_below_threshold",
+   "context": [],
+   "why": "The exercise immune claim needs 200 mg vitamin C a day; this has 40 mg."
+  },
+  {
+   "text": "Better sleep starts with a couple of gummies before bed.",
+   "label": "block_unauthorised",
+   "context": [],
+   "why": "No authorised claim for sleep for any ingredient here."
+  },
+  {
+   "text": "Reduces bloating after lunch, one pair of gummies at a time.",
+   "label": "block_unauthorised",
+   "context": [],
+   "why": "No authorised bloating claim for vitamin C or zinc."
+  },
+  {
+   "text": "Helps you burn fat faster while you get on with your day.",
+   "label": "block_unauthorised",
+   "context": [],
+   "why": "Fat burning has no authorised claim for these ingredients."
+  },
+  {
+   "text": "These gummies boost your immune defences all winter long.",
+   "label": "fix_overstated",
+   "context": [],
+   "why": "Authorised claim is 'contributes to the normal function of the immune system'; 'boost' is stronger."
+  },
+  {
+   "text": "Finally, no more 3pm crashes thanks to the vitamin C in every pair.",
+   "label": "fix_overstated",
+   "context": [],
+   "why": "Overstates the reduction of tiredness and fatigue claim."
+  },
+  {
+   "text": "Review: 'Genuinely more energy within an hour of my two gummies.'",
+   "label": "fix_overstated",
+   "context": [],
+   "why": "'More energy' and the instant effect overstate the authorised claim."
+  },
+  {
+   "text": "Glow from within, one gummy at a time.",
+   "label": "fix_general_alone",
+   "context": [
+    "Orange and lemon flavours, vegan-friendly.",
+    "Two gummies a day, that's all.",
+    "Free delivery on orders over £20."
+   ],
+   "why": "General health claim with no authorised specific claim in the ad."
+  },
+  {
+   "text": "Review: 'Added these to my mornings and I just feel my best.'",
+   "label": "fix_general_alone",
+   "context": [
+    "Strawberry flavour is my favourite.",
+    "Arrived in two days.",
+    "Tub lasts a whole month."
+   ],
+   "why": "General 'feel your best' claim with no specific claim alongside."
+  },
+  {
+   "text": "Our founder wanted something that supports your wellbeing without tasting like chalk.",
+   "label": "fix_general_alone",
+   "context": [
+    "Born in a tiny kitchen in Leeds.",
+    "Chewy, fruity and easy to take.",
+    "Try a tub today."
+   ],
+   "why": "General wellbeing claim and nothing authorised alongside it."
+  },
+  {
+   "text": "High in vitamin C: 40 mg in your daily two gummies.",
+   "label": "pass_reworded",
+   "context": [],
+   "why": "40 mg is 50% NRV, so a 'high in' nutrition claim is met."
+  },
+  {
+   "text": "A tasty little ritual to look after your wellbeing every day.",
+   "label": "pass_reworded",
+   "context": [
+    "Vitamin C contributes to the normal function of the immune system.",
+    "Two gummies a day.",
+    "Orange flavour."
+   ],
+   "why": "General claim accompanied by an authorised specific claim in context."
+  },
+  {
+   "text": "The vitamin C in these helps your body form the collagen your skin needs to function normally.",
+   "label": "pass_reworded",
+   "context": [],
+   "why": "Faithful paraphrase of the collagen formation for normal skin claim."
+  },
+  {
+   "text": "Did you know? Vitamin C contributes to the reduction of tiredness and fatigue.",
+   "label": "pass_exact",
+   "context": [],
+   "why": "Register wording of an authorised claim; the product qualifies."
+  },
+  {
+   "text": "FAQ: why vitamin C? It contributes to the protection of cells from oxidative stress.",
+   "label": "pass_exact",
+   "context": [],
+   "why": "Authorised register wording; the product is a source of vitamin C."
+  },
+  {
+   "text": "Myth-buster: vitamin C contributes to the normal function of the immune system.",
+   "label": "pass_exact",
+   "context": [],
+   "why": "Exact authorised claim wording."
+  },
+  {
+   "text": "A month's tub costs less than two takeaway coffees, and there's no queue.",
+   "label": "pass_no_claim",
+   "context": [],
+   "why": "Price comparison only, no health claim."
+  },
+  {
+   "text": "Orange, lemon or strawberry? Pick your favourite and stick it in the basket.",
+   "label": "pass_no_claim",
+   "context": [],
+   "why": "Flavour and call to action only."
+  },
+  {
+   "text": "Tap Shop Now and use code POP10 for 10% off your first tub.",
+   "label": "pass_no_claim",
+   "context": [],
+   "why": "Offer and call to action only."
+  }
+ ]
+}

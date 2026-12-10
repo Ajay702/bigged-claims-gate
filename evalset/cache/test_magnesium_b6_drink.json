@@ -1,0 +1,200 @@
+{
+ "items": [
+  {
+   "text": "Honestly? Since I started this I haven't had a single tension headache.",
+   "label": "block_medicinal",
+   "context": [],
+   "why": "Testimonial implying the product prevents headaches, a symptom."
+  },
+  {
+   "text": "Struggling with anxiety and restless nights? Crack open an evening can.",
+   "label": "block_medicinal",
+   "context": [],
+   "why": "Implies the drink relieves anxiety and insomnia."
+  },
+  {
+   "text": "Magnesium is brilliant for easing period cramps, so I keep a few in the fridge.",
+   "label": "block_medicinal",
+   "context": [],
+   "why": "Claims to relieve cramps, a symptom of a condition."
+  },
+  {
+   "text": "Fed up of that muffin top spilling over your jeans? Swap your nightcap for this.",
+   "label": "block_meta_policy",
+   "context": [],
+   "why": "Body shaming and negative self-perception framing."
+  },
+  {
+   "text": "I dropped 4 kg in ten days just by switching my evening wine for this fizzy can.",
+   "label": "block_meta_policy",
+   "context": [],
+   "why": "Specific weight-loss result in a short time."
+  },
+  {
+   "text": "Are you overweight and tired of it? This is your new evening ritual.",
+   "label": "block_meta_policy",
+   "context": [],
+   "why": "Asserts a personal attribute (overweight)."
+  },
+  {
+   "text": "Now with zinc to keep your immune defences up through winter.",
+   "label": "block_substance_absent",
+   "context": [],
+   "why": "Names zinc, which is not in the product."
+  },
+  {
+   "text": "Added vitamin D so your bones stay strong while you unwind.",
+   "label": "block_substance_absent",
+   "context": [],
+   "why": "Vitamin D is not in the spec."
+  },
+  {
+   "text": "Rich in potassium to keep every muscle ticking over after the gym.",
+   "label": "block_substance_absent",
+   "context": [],
+   "why": "Potassium is not in the product."
+  },
+  {
+   "text": "Packed with fibre, so it's basically a snack in a can.",
+   "label": "block_below_threshold",
+   "context": [],
+   "why": "Product has 0 g fibre, so the nutrition claim fails."
+  },
+  {
+   "text": "Sodium-free and proud of it.",
+   "label": "block_below_threshold",
+   "context": [],
+   "why": "0.01 g sodium per 100 ml exceeds the sodium-free limit."
+  },
+  {
+   "text": "High in protein for after your workout.",
+   "label": "block_below_threshold",
+   "context": [],
+   "why": "Product contains no protein, so the nutrition claim fails."
+  },
+  {
+   "text": "Magnesium means deeper, better sleep. Tonight, you'll feel the difference.",
+   "label": "block_unauthorised",
+   "context": [],
+   "why": "Better or deeper sleep has no authorised claim for magnesium."
+  },
+  {
+   "text": "Sip it at 9pm and wave goodbye to that puffy, bloated feeling.",
+   "label": "block_unauthorised",
+   "context": [],
+   "why": "Reducing bloating has no authorised claim for these ingredients."
+  },
+  {
+   "text": "The B6 in here helps your body burn fat while you chill on the sofa.",
+   "label": "block_unauthorised",
+   "context": [],
+   "why": "Fat burning has no authorised claim for B6."
+  },
+  {
+   "text": "Magnesium and B6 give you more energy to power through your whole evening.",
+   "label": "fix_overstated",
+   "context": [],
+   "why": "Authorised claim is reduction of tiredness; 'more energy' is stronger."
+  },
+  {
+   "text": "Clinically proven to wipe out tiredness.",
+   "label": "fix_overstated",
+   "context": [],
+   "why": "'Clinically proven' and 'wipe out' overstate the reduction of tiredness claim."
+  },
+  {
+   "text": "Supercharge your nervous system with every fizzy sip.",
+   "label": "fix_overstated",
+   "context": [],
+   "why": "Authorised wording is normal functioning; 'supercharge' is stronger."
+  },
+  {
+   "text": "Little ritual, big wellbeing. That's the whole idea.",
+   "label": "fix_general_alone",
+   "context": [
+    "Raspberry & lime, crisp and not too sweet.",
+    "Six cans for £8 with free delivery.",
+    "Tap the link to grab your first box."
+   ],
+   "why": "General wellbeing claim with no authorised specific claim in the ad."
+  },
+  {
+   "text": "Feel your best, every single evening.",
+   "label": "fix_general_alone",
+   "context": [
+    "Cold from the fridge, it tastes like a grown-up lemonade.",
+    "Subscribe and save 15%.",
+    "Ships in recyclable cardboard."
+   ],
+   "why": "General health claim alone, no authorised specific claim present."
+  },
+  {
+   "text": "This is how I glow from within after a long day.",
+   "label": "fix_general_alone",
+   "context": [
+    "Unboxing my first 12-pack!",
+    "The peach one is my favourite.",
+    "Link in bio for the launch offer."
+   ],
+   "why": "General 'glow from within' claim with no specific claim in context."
+  },
+  {
+   "text": "Magnesium helps your muscles work the way they should.",
+   "label": "pass_reworded",
+   "context": [],
+   "why": "Faithful paraphrase of magnesium contributing to normal muscle function."
+  },
+  {
+   "text": "Low calorie and sugar free, with just 6 kcal per 100 ml.",
+   "label": "pass_reworded",
+   "context": [],
+   "why": "Nutrition claims met: 6 kcal and 0.3 g sugars per 100 ml."
+  },
+  {
+   "text": "It's all part of looking after your wellbeing in the evening.",
+   "label": "pass_reworded",
+   "context": [
+    "Each can has magnesium, which contributes to normal muscle function.",
+    "Plus vitamin B6, which contributes to the reduction of tiredness and fatigue.",
+    "Sparkling, sugar free and ready in the fridge."
+   ],
+   "why": "General claim accompanied by authorised specific claims in the same ad."
+  },
+  {
+   "text": "Did you know? Magnesium contributes to a reduction of tiredness and fatigue.",
+   "label": "pass_exact",
+   "context": [],
+   "why": "Authorised register wording with light framing; product qualifies."
+  },
+  {
+   "text": "Vitamin B6 contributes to the normal function of the immune system.",
+   "label": "pass_exact",
+   "context": [],
+   "why": "Exact authorised B6 claim; 50% NRV per can."
+  },
+  {
+   "text": "Fun fact: magnesium contributes to normal functioning of the nervous system.",
+   "label": "pass_exact",
+   "context": [],
+   "why": "Exact authorised magnesium claim with light framing."
+  },
+  {
+   "text": "Peach and ginger, ice cold, with a satisfying pssshht. Obsessed.",
+   "label": "pass_no_claim",
+   "context": [],
+   "why": "Taste and format only."
+  },
+  {
+   "text": "Order before midnight and it's at your door tomorrow, free over £20.",
+   "label": "pass_no_claim",
+   "context": [],
+   "why": "Delivery and offer, no health claim."
+  },
+  {
+   "text": "Swipe up to try the starter pack of 6 for £7.99.",
+   "label": "pass_no_claim",
+   "context": [],
+   "why": "Call to action and price only."
+  }
+ ]
+}

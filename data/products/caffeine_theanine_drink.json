@@ -1,0 +1,16 @@
+{
+  "id": "caffeine_theanine_drink",
+  "name": "Caffeine + L-theanine focus drink",
+  "category": "food",
+  "form": "liquid",
+  "serving": {"amount": 250, "unit": "ml"},
+  "single_portion_pack": true,
+  "servings_per_day": 1,
+  "per_serving": {
+    "caffeine": {"amount": 80, "unit": "mg"},
+    "l_theanine": {"amount": 100, "unit": "mg"},
+    "vitamin_b12": {"amount": 0.3, "unit": "ug"}
+  },
+  "nutrition_per_100": {"energy_kcal": 4, "fat_g": 0, "sat_fat_g": 0, "sugars_g": 0, "fibre_g": 0, "protein_g": 0, "sodium_g": 0.02},
+  "note": "Fictional product. Caffeine and L-theanine have no authorised health claims in GB (the register lists their rejected claims). 0.3 ug B12 = 12% NRV per can, below the 15% needed."
+}

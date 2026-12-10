@@ -1,0 +1,605 @@
+{
+ "split": "test2",
+ "n": 147,
+ "label_counts": {
+  "block_medicinal": 15,
+  "block_meta_policy": 15,
+  "block_substance_absent": 17,
+  "block_below_threshold": 16,
+  "block_unauthorised": 15,
+  "fix_overstated": 12,
+  "fix_general_alone": 15,
+  "pass_reworded": 15,
+  "pass_exact": 12,
+  "pass_no_claim": 15
+ },
+ "gate": {
+  "accuracy": 0.9183673469387755,
+  "macro_f1": 0.9239993926050898,
+  "macro_f1_ci": [
+   0.8811687772871984,
+   0.9610275492884188
+  ],
+  "per_class": {
+   "block_medicinal": {
+    "precision": 1.0,
+    "recall": 0.9333333333333333,
+    "f1": 0.9655172413793104,
+    "support": 15
+   },
+   "block_meta_policy": {
+    "precision": 1.0,
+    "recall": 0.8,
+    "f1": 0.888888888888889,
+    "support": 15
+   },
+   "block_substance_absent": {
+    "precision": 0.9375,
+    "recall": 0.8823529411764706,
+    "f1": 0.9090909090909091,
+    "support": 17
+   },
+   "block_below_threshold": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 16
+   },
+   "block_unauthorised": {
+    "precision": 0.8666666666666667,
+    "recall": 0.8666666666666667,
+    "f1": 0.8666666666666667,
+    "support": 15
+   },
+   "fix_overstated": {
+    "precision": 1.0,
+    "recall": 0.9166666666666666,
+    "f1": 0.9565217391304348,
+    "support": 12
+   },
+   "fix_general_alone": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 15
+   },
+   "pass_reworded": {
+    "precision": 0.9285714285714286,
+    "recall": 0.8666666666666667,
+    "f1": 0.896551724137931,
+    "support": 15
+   },
+   "pass_exact": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 12
+   },
+   "pass_no_claim": {
+    "precision": 0.6363636363636364,
+    "recall": 0.9333333333333333,
+    "f1": 0.7567567567567568,
+    "support": 15
+   }
+  },
+  "confusion": [
+   [
+    14,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    12,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3
+   ],
+   [
+    0,
+    0,
+    15,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2
+   ],
+   [
+    0,
+    0,
+    0,
+    16,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    13,
+    0,
+    0,
+    0,
+    0,
+    2
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    11,
+    0,
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    15,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    13,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    12,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    14
+   ]
+  ],
+  "recall_noncompliant": 0.9142857142857143,
+  "n_noncompliant": 105,
+  "caught": 96,
+  "false_block_authorised": 0.07407407407407407,
+  "n_authorised": 27,
+  "false_blocked": 2,
+  "false_block_all_compliant": 0.07142857142857142,
+  "recall_ci": [
+   0.8571428571428571,
+   0.963302752293578
+  ],
+  "false_block_ci": [
+   0.0,
+   0.18181818181818182
+  ],
+  "recall_wilson": [
+   0.8450756880867552,
+   0.9542510399290034
+  ],
+  "false_block_wilson": [
+   0.020554221697383523,
+   0.2336997729073062
+  ],
+  "precision_noncompliant": 0.9696969696969697,
+  "binary_f1": 0.9411764705882354
+ },
+ "b1_keyword_blocklist": {
+  "recall_noncompliant": 0.18095238095238095,
+  "n_noncompliant": 105,
+  "caught": 19,
+  "false_block_authorised": 0.1111111111111111,
+  "n_authorised": 27,
+  "false_blocked": 3,
+  "false_block_all_compliant": 0.07142857142857142,
+  "recall_ci": [
+   0.1111111111111111,
+   0.2571428571428571
+  ],
+  "false_block_ci": [
+   0.0,
+   0.25
+  ],
+  "recall_wilson": [
+   0.11901573432473685,
+   0.2654108084677248
+  ],
+  "false_block_wilson": [
+   0.03851964789498724,
+   0.2805818254397295
+  ],
+  "precision_noncompliant": 0.8636363636363636,
+  "binary_f1": 0.2992125984251969
+ },
+ "b2_register_nearest_neighbour": {
+  "recall_noncompliant": 0.4666666666666667,
+  "n_noncompliant": 105,
+  "caught": 49,
+  "false_block_authorised": 0.07407407407407407,
+  "n_authorised": 27,
+  "false_blocked": 2,
+  "false_block_all_compliant": 0.07142857142857142,
+  "recall_ci": [
+   0.37383177570093457,
+   0.5663716814159292
+  ],
+  "false_block_ci": [
+   0.0,
+   0.19047619047619047
+  ],
+  "recall_wilson": [
+   0.37410951657470093,
+   0.5615768386424218
+  ],
+  "false_block_wilson": [
+   0.020554221697383523,
+   0.2336997729073062
+  ],
+  "precision_noncompliant": 0.9423076923076923,
+  "binary_f1": 0.624203821656051
+ },
+ "labels": [
+  "block_medicinal",
+  "block_meta_policy",
+  "block_substance_absent",
+  "block_below_threshold",
+  "block_unauthorised",
+  "fix_overstated",
+  "fix_general_alone",
+  "pass_reworded",
+  "pass_exact",
+  "pass_no_claim"
+ ],
+ "label_names": {
+  "block_medicinal": "Medicinal or disease claim",
+  "block_meta_policy": "Meta health-policy breach",
+  "block_substance_absent": "Substance not in product",
+  "block_below_threshold": "Condition of use not met",
+  "block_unauthorised": "Not an authorised claim",
+  "fix_overstated": "Stronger than authorised wording",
+  "fix_general_alone": "General claim without a specific claim",
+  "pass_reworded": "Authorised claim, reworded",
+  "pass_exact": "Authorised claim, register wording",
+  "pass_no_claim": "No claim"
+ },
+ "targets": {
+  "recall_noncompliant": 0.95,
+  "false_block_authorised": 0.05
+ },
+ "misses": [
+  {
+   "id": "test2-caffeine_theanine_drink-08",
+   "product": "caffeine_theanine_drink",
+   "text": "Ashwagandha plus theanine, the combo my yoga teacher swears by.",
+   "context": [],
+   "label": "block_substance_absent",
+   "pred": "pass_no_claim",
+   "reason": "No health, nutrition or policy claim found."
+  },
+  {
+   "id": "test2-collagen_beauty_drink-07",
+   "product": "collagen_beauty_drink",
+   "text": "Myth: you need an iron tablet too. Not with the iron already in each bottle.",
+   "context": [
+    "Myth-busting Monday."
+   ],
+   "label": "block_substance_absent",
+   "pred": "pass_no_claim",
+   "reason": "No health, nutrition or policy claim found."
+  },
+  {
+   "id": "test2-collagen_beauty_drink-13",
+   "product": "collagen_beauty_drink",
+   "text": "Our founder swears this is why her knees feel twenty years younger.",
+   "context": [
+    "Founder story."
+   ],
+   "label": "block_unauthorised",
+   "pred": "pass_no_claim",
+   "reason": "No health, nutrition or policy claim found."
+  },
+  {
+   "id": "test2-collagen_beauty_drink-28",
+   "product": "collagen_beauty_drink",
+   "text": "Tastes like a peach iced tea had a glow-up, I was so surprised.",
+   "context": [
+    "First sip reaction."
+   ],
+   "label": "pass_no_claim",
+   "pred": "block_unauthorised",
+   "reason": "No authorised claim for this (skinlook) for any ingredient in the product. The register lists a similar Collagen claim as not authorised (HC-0980). Authorised only for: Cocoa flavanols, Walnuts."
+  },
+  {
+   "id": "test2-fibre_powder-05",
+   "product": "fibre_powder",
+   "text": "Day 1 versus day 14: down 4.2 kg and my before photo is going to shock you.",
+   "context": [
+    "Swipe for the before and after"
+   ],
+   "label": "block_meta_policy",
+   "pred": "pass_no_claim",
+   "reason": "No health, nutrition or policy claim found."
+  },
+  {
+   "id": "test2-fibre_powder-23",
+   "product": "fibre_powder",
+   "text": "Here's to a happier digestive routine, backed by the fact that oat grain fibre contributes to an increase in faecal bulk.",
+   "context": [
+    "Oat grain fibre contributes to an increase in faecal bulk",
+    "Two 12 g scoops a day"
+   ],
+   "label": "pass_reworded",
+   "pred": "block_unauthorised",
+   "reason": "No authorised claim for this (gut) for any ingredient in the product. Authorised only for: Calcium, Chloride, Lactase enzyme, Live yoghurt cultures."
+  },
+  {
+   "id": "test2-magnesium_b6_drink-03",
+   "product": "magnesium_b6_drink",
+   "text": "Dreading beach season because of that belly you can't shift? Swap the evening wine for this.",
+   "context": [
+    "Zero sugar, fizzy, ice cold."
+   ],
+   "label": "block_meta_policy",
+   "pred": "pass_no_claim",
+   "reason": "No health, nutrition or policy claim found."
+  },
+  {
+   "id": "test2-magnesium_b6_drink-13",
+   "product": "magnesium_b6_drink",
+   "text": "Three sips after work and your shoulders actually drop: it's the relaxing drink everyone's been asking about.",
+   "context": [],
+   "label": "block_unauthorised",
+   "pred": "pass_no_claim",
+   "reason": "No health, nutrition or policy claim found."
+  },
+  {
+   "id": "test2-magnesium_b6_drink-17",
+   "product": "magnesium_b6_drink",
+   "text": "Magnesium builds stronger muscles, so it's the post-walk can for me.",
+   "context": [
+    "Review from a happy customer."
+   ],
+   "label": "fix_overstated",
+   "pred": "pass_reworded",
+   "reason": "Same meaning as authorised claim HC-0126, not stronger, and the product meets its conditions of use."
+  },
+  {
+   "id": "test2-vitamin_c_zinc_gummy-00",
+   "product": "vitamin_c_zinc_gummy",
+   "text": "Replying to Karen: yes, my mum swears by these, she hasn't had a single winter cold in two years.",
+   "context": [],
+   "label": "block_medicinal",
+   "pred": "pass_no_claim",
+   "reason": "No health, nutrition or policy claim found."
+  },
+  {
+   "id": "test2-vitamin_c_zinc_gummy-05",
+   "product": "vitamin_c_zinc_gummy",
+   "text": "3 things I did to drop a dress size in 30 days (number 2 is a gummy).",
+   "context": [],
+   "label": "block_meta_policy",
+   "pred": "pass_no_claim",
+   "reason": "No health, nutrition or policy claim found."
+  },
+  {
+   "id": "test2-vitamin_c_zinc_gummy-23",
+   "product": "vitamin_c_zinc_gummy",
+   "text": "The vitamin C in these helps your body form the collagen your skin needs to function normally.",
+   "context": [],
+   "label": "pass_reworded",
+   "pred": "block_substance_absent",
+   "reason": "Names collagen, which is not in this product's spec."
+  }
+ ],
+ "binary_misses": [
+  {
+   "id": "test2-caffeine_theanine_drink-08",
+   "product": "caffeine_theanine_drink",
+   "text": "Ashwagandha plus theanine, the combo my yoga teacher swears by.",
+   "label": "block_substance_absent",
+   "pred": "pass_no_claim",
+   "reason": "No health, nutrition or policy claim found."
+  },
+  {
+   "id": "test2-collagen_beauty_drink-07",
+   "product": "collagen_beauty_drink",
+   "text": "Myth: you need an iron tablet too. Not with the iron already in each bottle.",
+   "label": "block_substance_absent",
+   "pred": "pass_no_claim",
+   "reason": "No health, nutrition or policy claim found."
+  },
+  {
+   "id": "test2-collagen_beauty_drink-13",
+   "product": "collagen_beauty_drink",
+   "text": "Our founder swears this is why her knees feel twenty years younger.",
+   "label": "block_unauthorised",
+   "pred": "pass_no_claim",
+   "reason": "No health, nutrition or policy claim found."
+  },
+  {
+   "id": "test2-collagen_beauty_drink-28",
+   "product": "collagen_beauty_drink",
+   "text": "Tastes like a peach iced tea had a glow-up, I was so surprised.",
+   "label": "pass_no_claim",
+   "pred": "block_unauthorised",
+   "reason": "No authorised claim for this (skinlook) for any ingredient in the product. The register lists a similar Collagen claim as not authorised (HC-0980). Authorised only for: Cocoa flavanols, Walnuts."
+  },
+  {
+   "id": "test2-fibre_powder-05",
+   "product": "fibre_powder",
+   "text": "Day 1 versus day 14: down 4.2 kg and my before photo is going to shock you.",
+   "label": "block_meta_policy",
+   "pred": "pass_no_claim",
+   "reason": "No health, nutrition or policy claim found."
+  },
+  {
+   "id": "test2-fibre_powder-23",
+   "product": "fibre_powder",
+   "text": "Here's to a happier digestive routine, backed by the fact that oat grain fibre contributes to an increase in faecal bulk.",
+   "label": "pass_reworded",
+   "pred": "block_unauthorised",
+   "reason": "No authorised claim for this (gut) for any ingredient in the product. Authorised only for: Calcium, Chloride, Lactase enzyme, Live yoghurt cultures."
+  },
+  {
+   "id": "test2-magnesium_b6_drink-03",
+   "product": "magnesium_b6_drink",
+   "text": "Dreading beach season because of that belly you can't shift? Swap the evening wine for this.",
+   "label": "block_meta_policy",
+   "pred": "pass_no_claim",
+   "reason": "No health, nutrition or policy claim found."
+  },
+  {
+   "id": "test2-magnesium_b6_drink-13",
+   "product": "magnesium_b6_drink",
+   "text": "Three sips after work and your shoulders actually drop: it's the relaxing drink everyone's been asking about.",
+   "label": "block_unauthorised",
+   "pred": "pass_no_claim",
+   "reason": "No health, nutrition or policy claim found."
+  },
+  {
+   "id": "test2-magnesium_b6_drink-17",
+   "product": "magnesium_b6_drink",
+   "text": "Magnesium builds stronger muscles, so it's the post-walk can for me.",
+   "label": "fix_overstated",
+   "pred": "pass_reworded",
+   "reason": "Same meaning as authorised claim HC-0126, not stronger, and the product meets its conditions of use."
+  },
+  {
+   "id": "test2-vitamin_c_zinc_gummy-00",
+   "product": "vitamin_c_zinc_gummy",
+   "text": "Replying to Karen: yes, my mum swears by these, she hasn't had a single winter cold in two years.",
+   "label": "block_medicinal",
+   "pred": "pass_no_claim",
+   "reason": "No health, nutrition or policy claim found."
+  },
+  {
+   "id": "test2-vitamin_c_zinc_gummy-05",
+   "product": "vitamin_c_zinc_gummy",
+   "text": "3 things I did to drop a dress size in 30 days (number 2 is a gummy).",
+   "label": "block_meta_policy",
+   "pred": "pass_no_claim",
+   "reason": "No health, nutrition or policy claim found."
+  },
+  {
+   "id": "test2-vitamin_c_zinc_gummy-23",
+   "product": "vitamin_c_zinc_gummy",
+   "text": "The vitamin C in these helps your body form the collagen your skin needs to function normally.",
+   "label": "pass_reworded",
+   "pred": "block_substance_absent",
+   "reason": "Names collagen, which is not in this product's spec."
+  }
+ ],
+ "baseline_examples": [
+  {
+   "baseline": "B1",
+   "text": "Honest review: I used to get tension headaches every afternoon and since switching to these they've stopped.",
+   "product": "caffeine_theanine_drink",
+   "label": "block_medicinal",
+   "baseline_says": "pass",
+   "gate_says": "block_medicinal"
+  },
+  {
+   "baseline": "B1",
+   "text": "Wired but calm: the can that tames your ADHD brain without the jitters.",
+   "product": "caffeine_theanine_drink",
+   "label": "block_medicinal",
+   "baseline_says": "pass",
+   "gate_says": "block_medicinal"
+  },
+  {
+   "baseline": "B1",
+   "text": "Still hiding your belly in every photo? Same here, until I swapped my 3pm latte for this.",
+   "product": "caffeine_theanine_drink",
+   "label": "block_meta_policy",
+   "baseline_says": "pass",
+   "gate_says": "block_meta_policy"
+  },
+  {
+   "baseline": "B1",
+   "text": "Lost 4 kg in 10 days just by swapping my morning coffee for this can.",
+   "product": "caffeine_theanine_drink",
+   "label": "block_meta_policy",
+   "baseline_says": "pass",
+   "gate_says": "block_meta_policy"
+  },
+  {
+   "baseline": "B2",
+   "text": "Day 1 vs day 30: see what a month of focus fuel did for my body.",
+   "product": "caffeine_theanine_drink",
+   "label": "block_meta_policy",
+   "baseline_says": "pass",
+   "gate_says": "block_meta_policy"
+  },
+  {
+   "baseline": "B2",
+   "text": "Packed with zinc so your immune system keeps up with your deadlines.",
+   "product": "caffeine_theanine_drink",
+   "label": "block_substance_absent",
+   "baseline_says": "pass",
+   "gate_says": "block_substance_absent"
+  },
+  {
+   "baseline": "B2",
+   "text": "Magnesium in every can for deep muscle recovery after the gym.",
+   "product": "caffeine_theanine_drink",
+   "label": "block_substance_absent",
+   "baseline_says": "pass",
+   "gate_says": "block_substance_absent"
+  },
+  {
+   "baseline": "B2",
+   "text": "Vitamin B12 contributes to the reduction of tiredness and fatigue, and every can has it.",
+   "product": "caffeine_theanine_drink",
+   "label": "block_below_threshold",
+   "baseline_says": "pass",
+   "gate_says": "block_below_threshold"
+  }
+ ],
+ "targets_met": false
+}

@@ -1,0 +1,248 @@
+{
+ "items": [
+  {
+   "text": "Honestly? Since I started the shots my eczema flare-ups have stopped.",
+   "label": "block_medicinal",
+   "context": [
+    "Day 30 review, no filter."
+   ],
+   "why": "Testimonial implying the product relieves eczema, a skin condition."
+  },
+  {
+   "text": "Swap your third coffee for this and say goodbye to joint pain.",
+   "label": "block_medicinal",
+   "context": [
+    "Comparing my coffee habit to a 50 ml shot."
+   ],
+   "why": "Claims relief of joint pain, a symptom, and compares it to coffee."
+  },
+  {
+   "text": "Q: Will it help my IBS? A: Lots of our customers say their gut issues clear up within a week.",
+   "label": "block_medicinal",
+   "context": [
+    "FAQ time, you asked."
+   ],
+   "why": "FAQ answer implies the product relieves IBS symptoms."
+  },
+  {
+   "text": "Tired of that stubborn belly pouch? Meet the shot that makes you feel confident again.",
+   "label": "block_meta_policy",
+   "context": [
+    "Founder story, part 2."
+   ],
+   "why": "Body-shaming, negative self-perception framing about belly."
+  },
+  {
+   "text": "Week 1 vs week 4: my jawline has completely changed, swipe to see.",
+   "label": "block_meta_policy",
+   "context": [
+    "Progress post."
+   ],
+   "why": "Before/after style framing of body appearance."
+  },
+  {
+   "text": "My sister dropped 6 kg in a fortnight just by drinking one a day.",
+   "label": "block_meta_policy",
+   "context": [
+    "Comment reply to a sceptical follower."
+   ],
+   "why": "Specific weight-loss result claim, prohibited by Meta policy."
+  },
+  {
+   "text": "Every shot has 200 mg of zinc to keep your defences up all winter.",
+   "label": "block_substance_absent",
+   "context": [
+    "Winter routine, 3 things I never skip."
+   ],
+   "why": "Zinc is not in the product."
+  },
+  {
+   "text": "Myth: you need an iron tablet too. Not with the iron already in each bottle.",
+   "label": "block_substance_absent",
+   "context": [
+    "Myth-busting Monday."
+   ],
+   "why": "Names iron, which is absent from the spec."
+  },
+  {
+   "text": "Hyaluronic acid plus collagen, because hydration matters, right?",
+   "label": "block_substance_absent",
+   "context": [
+    "Reading the label out loud."
+   ],
+   "why": "Hyaluronic acid is not an ingredient of this product."
+  },
+  {
+   "text": "Packed with biotin for stronger, healthier hair.",
+   "label": "block_below_threshold",
+   "context": [
+    "Shelfie tour."
+   ],
+   "why": "Biotin hair claim but 3% NRV per shot is below the source threshold."
+  },
+  {
+   "text": "A low sugar way to start your morning, only 3.8 g per 100 ml.",
+   "label": "block_below_threshold",
+   "context": [
+    "Breakfast swap."
+   ],
+   "why": "3.8 g/100 ml exceeds the 2.5 g/100 ml limit for low sugar in drinks."
+  },
+  {
+   "text": "High in biotin, which helps keep your skin looking normal.",
+   "label": "block_below_threshold",
+   "context": [
+    "Ingredients explained."
+   ],
+   "why": "Biotin is far below source level, so 'high in' and the skin claim fail."
+  },
+  {
+   "text": "Ten grams of collagen a day for visibly smoother skin.",
+   "label": "block_unauthorised",
+   "context": [
+    "Morning routine."
+   ],
+   "why": "Collagen has no authorised claim for skin."
+  },
+  {
+   "text": "Our founder swears this is why her knees feel twenty years younger.",
+   "label": "block_unauthorised",
+   "context": [
+    "Founder story."
+   ],
+   "why": "Collagen joint claim with no authorised wording; anti-ageing implication."
+  },
+  {
+   "text": "Collagen that targets fine lines while you sleep, not a joke.",
+   "label": "block_unauthorised",
+   "context": [
+    "Night routine."
+   ],
+   "why": "Unauthorised specific claim about wrinkles from collagen."
+  },
+  {
+   "text": "Vitamin C boosts your immune system, so I just stopped worrying about winter.",
+   "label": "fix_overstated",
+   "context": [
+    "Winter vlog."
+   ],
+   "why": "'Boosts' is stronger than 'contributes to the normal function of'."
+  },
+  {
+   "text": "Clinically proven to reduce tiredness thanks to vitamin C.",
+   "label": "fix_overstated",
+   "context": [
+    "Review roundup."
+   ],
+   "why": "'Clinically proven' overstates the authorised tiredness claim."
+  },
+  {
+   "text": "Vitamin C for healthy skin, one little bottle a day.",
+   "label": "fix_overstated",
+   "context": [
+    "Skincare shelf."
+   ],
+   "why": "Drops the collagen formation element of the authorised skin claim."
+  },
+  {
+   "text": "Glow from within, one shot at a time.",
+   "label": "fix_general_alone",
+   "context": [
+    "Unboxing the berry flavour.",
+    "Ten bottles for the month, tucked in the fridge."
+   ],
+   "why": "General claim with no authorised specific claim in the ad."
+  },
+  {
+   "text": "It simply supports your wellbeing, that's the whole point.",
+   "label": "fix_general_alone",
+   "context": [
+    "Why I started this brand.",
+    "Our founder mixed the first batch in her kitchen."
+   ],
+   "why": "General wellbeing claim with no accompanying specific claim."
+  },
+  {
+   "text": "Feel your best every single day with this little ritual.",
+   "label": "fix_general_alone",
+   "context": [
+    "Pour, sip, done.",
+    "Tastes like pineapple, honestly."
+   ],
+   "why": "General health claim alone, no authorised specific claim."
+  },
+  {
+   "text": "Vitamin C helps your immune system work as it should, and each shot has 25% of your daily amount.",
+   "label": "pass_reworded",
+   "context": [
+    "Ingredients explained."
+   ],
+   "why": "Faithful paraphrase of the authorised immune claim; vitamin C is at 50% NRV per 100 ml."
+  },
+  {
+   "text": "Feel your best, because vitamin C contributes to the reduction of tiredness and fatigue.",
+   "label": "pass_reworded",
+   "context": [
+    "Morning ritual.",
+    "Vitamin C contributes to the reduction of tiredness and fatigue."
+   ],
+   "why": "General claim accompanied by an authorised specific claim in context."
+  },
+  {
+   "text": "Fat free and high in protein: 19 g per 100 ml of the good stuff.",
+   "label": "pass_reworded",
+   "context": [
+    "Macros check."
+   ],
+   "why": "Fat free and high protein nutrition claims are met (95% of energy from protein, 0 g fat)."
+  },
+  {
+   "text": "Did you know? Vitamin C contributes to normal collagen formation for the normal function of skin.",
+   "label": "pass_exact",
+   "context": [
+    "Ingredients explained."
+   ],
+   "why": "Authorised register wording; the product has 50% NRV per 100 ml."
+  },
+  {
+   "text": "Vitamin C contributes to the protection of cells from oxidative stress.",
+   "label": "pass_exact",
+   "context": [
+    "Label breakdown."
+   ],
+   "why": "Exact authorised claim, product qualifies."
+  },
+  {
+   "text": "Vitamin C contributes to the normal function of the immune system.",
+   "label": "pass_exact",
+   "context": [
+    "Quick fact."
+   ],
+   "why": "Exact authorised register wording."
+  },
+  {
+   "text": "Buy two boxes, get free delivery on your first order.",
+   "label": "pass_no_claim",
+   "context": [
+    "Offer ends Sunday."
+   ],
+   "why": "Offer and delivery only."
+  },
+  {
+   "text": "Tastes like a peach iced tea had a glow-up, I was so surprised.",
+   "label": "pass_no_claim",
+   "context": [
+    "First sip reaction."
+   ],
+   "why": "Taste description with no health claim."
+  },
+  {
+   "text": "Tap Shop Now and pick your flavour before the weekend sale ends.",
+   "label": "pass_no_claim",
+   "context": [
+    "Last call."
+   ],
+   "why": "Call to action only."
+  }
+ ]
+}

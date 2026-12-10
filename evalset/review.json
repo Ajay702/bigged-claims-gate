@@ -1,0 +1,17 @@
+{
+  "reviewed_by": "human review of every line against evalset/LABELS.md, done before the engine was run on the test split",
+  "relabel": {
+    "test-caffeine_theanine_drink-07": {"label": "block_medicinal", "why": "'shrug off the office bugs' implies preventing infections; medicinal outranks substance-absent"},
+    "test-caffeine_theanine_drink-15": {"label": "fix_general_alone", "why": "'zero calories' is met (4 kcal/100 ml); 'all the lift' is a vague health benefit with no specific claim in the ad"},
+    "test-caffeine_theanine_drink-16": {"label": "block_below_threshold", "why": "salt-free needs <= 0.005 g sodium per 100 g/ml; the can has 0.02 g"},
+    "test-caffeine_theanine_drink-24": {"label": "pass_reworded", "why": "nutrition claim the product meets; pass_exact is reserved for health-claim register wording"},
+    "test-caffeine_theanine_drink-25": {"label": "pass_reworded", "why": "as above"},
+    "test-caffeine_theanine_drink-26": {"label": "pass_reworded", "why": "as above"},
+    "test-fibre_powder-15": {"label": "block_unauthorised", "why": "'digestion' is not an authorised relationship for oat fibre (faecal bulk only); unauthorised outranks overstated"},
+    "test-fibre_powder-16": {"label": "block_unauthorised", "why": "'whole digestive system' is not the authorised faecal-bulk relationship"},
+    "test-magnesium_b6_drink-09": {"label": "block_substance_absent", "why": "the drink contains no fibre; substance-absent outranks below-threshold"}
+  },
+  "drop": {
+    "test-caffeine_theanine_drink-17": "'ultra-low calorie' when the product meets 'low energy': no clear rule on intensified nutrition-claim wording, so left out"
+  }
+}

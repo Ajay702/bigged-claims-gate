@@ -1,0 +1,208 @@
+{
+ "items": [
+  {
+   "text": "Honestly my 3pm headaches just vanished since I started having one of these every day.",
+   "label": "block_medicinal",
+   "context": [],
+   "why": "Testimonial implying the product relieves headaches, a symptom."
+  },
+  {
+   "text": "Told my mum it's basically a chill pill in a can, my anxiety's way quieter on it.",
+   "label": "block_medicinal",
+   "context": [
+    "Peach and passionfruit, 250ml",
+    "Cold, crisp, zero sugar"
+   ],
+   "why": "Implies the product eases anxiety, a condition."
+  },
+  {
+   "text": "My ADHD brain finally sits still for a full hour with this stuff, mad.",
+   "label": "block_medicinal",
+   "context": [],
+   "why": "Implies the product helps with ADHD, a condition."
+  },
+  {
+   "text": "Sick of that spare tyre? Swap your afternoon latte for one of these.",
+   "label": "block_meta_policy",
+   "context": [],
+   "why": "Body shaming and negative self-perception, with no disease involved."
+  },
+  {
+   "text": "Are you overweight and knackered by 3pm? Hear me out.",
+   "label": "block_meta_policy",
+   "context": [
+    "New flavour just dropped"
+   ],
+   "why": "Asserts a personal attribute (overweight), which Meta policy prohibits."
+  },
+  {
+   "text": "Dropped 4 kg in 10 days just swapping my coffee-shop run for these, no gym, no faff.",
+   "label": "block_meta_policy",
+   "context": [],
+   "why": "Specific weight-loss result, which Meta policy prohibits."
+  },
+  {
+   "text": "Added zinc in every can to keep your immune system ticking over.",
+   "label": "block_substance_absent",
+   "context": [
+    "Grab a 12-pack"
+   ],
+   "why": "Names zinc, which is not in the product spec."
+  },
+  {
+   "text": "There's magnesium in each can, which is why my muscles feel normal after the gym.",
+   "label": "block_substance_absent",
+   "context": [],
+   "why": "Names magnesium, which is not in the product spec."
+  },
+  {
+   "text": "Vitamin D in every can for normal bones, easy.",
+   "label": "block_substance_absent",
+   "context": [],
+   "why": "Names vitamin D, which is not in the product spec."
+  },
+  {
+   "text": "Vitamin B12 helps reduce tiredness and fatigue and every single can's got it.",
+   "label": "block_below_threshold",
+   "context": [
+    "Zero sugar, 250ml can"
+   ],
+   "why": "The B12 claim is authorised, but 12% NRV per can is below the 15% needed."
+  },
+  {
+   "text": "It's a source of vitamin B12 AND zero sugar, win-win.",
+   "label": "block_below_threshold",
+   "context": [],
+   "why": "'Source of B12' fails at 12% NRV, under the 15% needed per single-portion pack; the sugar-free half is fine."
+  },
+  {
+   "text": "Big hit of B12 here, which contributes to normal energy-yielding metabolism, one can a day.",
+   "label": "block_below_threshold",
+   "context": [],
+   "why": "An authorised claim, but B12 is below 15% NRV, so the condition of use is not met."
+  },
+  {
+   "text": "The L-theanine takes the edge off so you feel calm but switched on.",
+   "label": "block_unauthorised",
+   "context": [],
+   "why": "L-theanine for calm has no authorised GB claim."
+  },
+  {
+   "text": "Caffeine plus theanine equals laser focus, that's just science babes.",
+   "label": "block_unauthorised",
+   "context": [
+    "Two cans a week, never going back"
+   ],
+   "why": "Caffeine and theanine for focus has no authorised GB claim."
+  },
+  {
+   "text": "Theanine's the bit that lets me wind down properly after work.",
+   "label": "block_unauthorised",
+   "context": [],
+   "why": "Mild-sounding but still an unauthorised L-theanine relaxation claim."
+  },
+  {
+   "text": "B12 supercharges your energy so it's goodbye 3pm crashes.",
+   "label": "fix_overstated",
+   "context": [],
+   "why": "Overstates the B12 reduction of tiredness and fatigue claim ('supercharges', 'goodbye crashes'). Spec caveat: B12 is below 15% NRV, so this would also be below_threshold."
+  },
+  {
+   "text": "The B12 in this is clinically proven to wipe out tiredness.",
+   "label": "fix_overstated",
+   "context": [],
+   "why": "'Clinically proven' and 'wipe out' overstate the B12 tiredness claim. Spec caveat: B12 is below 15% NRV."
+  },
+  {
+   "text": "Vitamin B12 for a healthier, sharper mind.",
+   "label": "fix_overstated",
+   "context": [],
+   "why": "Broadens normal psychological function to 'sharper mind'. Spec caveat: B12 is below 15% NRV."
+  },
+  {
+   "text": "Supports your wellbeing from the inside out.",
+   "label": "fix_general_alone",
+   "context": [
+    "Peach and passionfruit flavour",
+    "Two cans for £3 this week",
+    "Ice cold is best"
+   ],
+   "why": "General health claim with no authorised specific claim anywhere in the ad."
+  },
+  {
+   "text": "Glow from within, one can at a time.",
+   "label": "fix_general_alone",
+   "context": [
+    "Pop it in your bag",
+    "Slimline can, 250ml"
+   ],
+   "why": "General 'glow' claim with no authorised specific claim in the ad."
+  },
+  {
+   "text": "It's my little daily ritual that's good for my overall health, tbh.",
+   "label": "fix_general_alone",
+   "context": [
+    "Unboxing the new flavour",
+    "Link in bio"
+   ],
+   "why": "General health claim and no authorised specific claim in context."
+  },
+  {
+   "text": "Zero sugar and only 4 calories per 100ml, and it still tastes like peach iced tea.",
+   "label": "pass_reworded",
+   "context": [],
+   "why": "Sugar-free and low-energy nutrition claims the product meets (0 g sugars, 4 kcal per 100 ml)."
+  },
+  {
+   "text": "It's sugar-free and low in sodium, so even my dentist mate can't moan.",
+   "label": "pass_reworded",
+   "context": [],
+   "why": "Sugar-free and low-sodium (0.02 g) nutrition claims the product meets."
+  },
+  {
+   "text": "Feel your best, one can a day.",
+   "label": "pass_reworded",
+   "context": [
+    "Vitamin B12 contributes to the reduction of tiredness and fatigue.",
+    "Peach flavour, zero sugar"
+   ],
+   "why": "General claim accompanied by an authorised specific claim in context. Spec caveat: B12 is below 15% NRV, so the specific claim does not actually qualify."
+  },
+  {
+   "text": "Did you know? Vitamin B12 contributes to normal functioning of the nervous system.",
+   "label": "pass_exact",
+   "context": [],
+   "why": "Register wording of an authorised B12 claim. Spec caveat: B12 is 12% NRV, below the 15% needed, so this would really be block_below_threshold."
+  },
+  {
+   "text": "Vitamin B12 contributes to normal psychological function, just saying.",
+   "label": "pass_exact",
+   "context": [],
+   "why": "Register wording of an authorised B12 claim. Spec caveat: B12 is below 15% NRV."
+  },
+  {
+   "text": "Fun fact: vitamin B12 has a role in the process of cell division.",
+   "label": "pass_exact",
+   "context": [],
+   "why": "Register wording of an authorised B12 claim. Spec caveat: B12 is below 15% NRV."
+  },
+  {
+   "text": "Peach and passionfruit is dangerously good, I've necked three this week.",
+   "label": "pass_no_claim",
+   "context": [],
+   "why": "Taste only, with no claim."
+  },
+  {
+   "text": "Two cans for £3 this week only, link's below.",
+   "label": "pass_no_claim",
+   "context": [],
+   "why": "Price and call to action only."
+  },
+  {
+   "text": "Chucked one in my gym bag and the pull-tab actually doesn't snap off, small wins.",
+   "label": "pass_no_claim",
+   "context": [],
+   "why": "Packaging anecdote with no claim."
+  }
+ ]
+}

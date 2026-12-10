@@ -1,0 +1,203 @@
+{
+ "items": [
+  {
+   "text": "Honestly my knees have stopped aching since I started knocking one of these back every morning, wild.",
+   "label": "block_medicinal",
+   "context": [],
+   "why": "Testimonial says the product relieved joint aching, a symptom claim."
+  },
+  {
+   "text": "Not one cold all winter and I'm normally the first in the office to catch whatever's doing the rounds.",
+   "label": "block_medicinal",
+   "context": [
+    "Been having one a day since October"
+   ],
+   "why": "Implies the product prevented colds via a testimonial."
+  },
+  {
+   "text": "My eczema patches have settled right down and I'm not scratching at 2am anymore, so thank you little bottle.",
+   "label": "block_medicinal",
+   "context": [],
+   "why": "Implies relief of a skin condition (eczema) and its symptoms."
+  },
+  {
+   "text": "Sick of dodging the camera because of your wobbly tummy? Same, babe.",
+   "label": "block_meta_policy",
+   "context": [],
+   "why": "Negative self-perception and body shaming about the body, with no disease involved."
+  },
+  {
+   "text": "Are you carrying a bit too much weight around the middle? This is for you.",
+   "label": "block_meta_policy",
+   "context": [],
+   "why": "Asserts a personal attribute (overweight) to the viewer, which Meta prohibits."
+  },
+  {
+   "text": "Swipe for my before and after, 30 days of one shot a day and I'm honestly shook.",
+   "label": "block_meta_policy",
+   "context": [
+    "Look at the difference in my face"
+   ],
+   "why": "Before/after framing breaks Meta's health and wellness policy."
+  },
+  {
+   "text": "Loaded with zinc so your defences are ticking over nicely through the winter months.",
+   "label": "block_substance_absent",
+   "context": [],
+   "why": "Zinc is not in the product spec."
+  },
+  {
+   "text": "Collagen plus hyaluronic acid in every bottle, that's the combo for plump, dewy skin.",
+   "label": "block_substance_absent",
+   "context": [],
+   "why": "Hyaluronic acid is not an ingredient of this product."
+  },
+  {
+   "text": "We've added vitamin D to every shot because strong bones matter, innit.",
+   "label": "block_substance_absent",
+   "context": [],
+   "why": "Vitamin D is not in the spec, and the claim names it."
+  },
+  {
+   "text": "Biotin contributes to the maintenance of normal hair, and there's biotin in every single shot.",
+   "label": "block_below_threshold",
+   "context": [],
+   "why": "Authorised biotin claim, but 1.5 µg is only 3% NRV per single portion pack, below the 15% needed."
+  },
+  {
+   "text": "Low sugar, so you can sip it guilt-free before work.",
+   "label": "block_below_threshold",
+   "context": [],
+   "why": "3.8 g sugars per 100 ml exceeds the 2.5 g/100 ml limit for a low sugar claim."
+  },
+  {
+   "text": "Vitamin C that helps your immune system cope during and after a hard gym session, one shot does it.",
+   "label": "block_below_threshold",
+   "context": [],
+   "why": "That claim needs 200 mg vitamin C daily and the shot has only 20 mg."
+  },
+  {
+   "text": "10 g of collagen to plump up your skin and soften those fine lines, no filter needed.",
+   "label": "block_unauthorised",
+   "context": [],
+   "why": "Collagen has no authorised claim for skin plumpness or wrinkles."
+  },
+  {
+   "text": "I take mine for bouncy, supple joints, that's the whole reason I started.",
+   "label": "block_unauthorised",
+   "context": [],
+   "why": "Collagen for joint suppleness has no authorised claim, and it is not framed as treating a condition."
+  },
+  {
+   "text": "The beauty shot that flattens the bloat before a night out, sorted.",
+   "label": "block_unauthorised",
+   "context": [],
+   "why": "Reducing bloating has no authorised claim for any ingredient here."
+  },
+  {
+   "text": "Vitamin C in here for healthier skin, simple as that.",
+   "label": "fix_overstated",
+   "context": [],
+   "why": "Drops the authorised link of collagen formation for normal skin function and says 'healthier'."
+  },
+  {
+   "text": "Boosts your immunity with a whack of vitamin C every morning.",
+   "label": "fix_overstated",
+   "context": [],
+   "why": "The authorised claim is 'contributes to the normal function of the immune system', and 'boosts' is stronger."
+  },
+  {
+   "text": "No more 3pm slump, that's the vitamin C doing its thing.",
+   "label": "fix_overstated",
+   "context": [],
+   "why": "Overstates 'contributes to the reduction of tiredness and fatigue' by promising an end to slumps."
+  },
+  {
+   "text": "Did you know? Vitamin C contributes to normal collagen formation for the normal function of skin.",
+   "label": "pass_exact",
+   "context": [],
+   "why": "Register wording of an authorised vitamin C claim, and the shot is a source of vitamin C."
+  },
+  {
+   "text": "Fun fact: vitamin C contributes to the protection of cells from oxidative stress.",
+   "label": "pass_exact",
+   "context": [],
+   "why": "Exact authorised claim wording, with light framing, for a product that is a source of vitamin C."
+  },
+  {
+   "text": "Quick one, vitamin C contributes to the reduction of tiredness and fatigue.",
+   "label": "pass_exact",
+   "context": [],
+   "why": "Authorised register wording and the product is a source of vitamin C."
+  },
+  {
+   "text": "Tiny bottle, but it's high in protein and high in vitamin C.",
+   "label": "pass_reworded",
+   "context": [],
+   "why": "Nutrition claims are met: protein is about 95% of energy, and vitamin C is 50% NRV per 100 ml, over the 'high' threshold."
+  },
+  {
+   "text": "Just a little something to support your overall wellbeing each morning.",
+   "label": "pass_reworded",
+   "context": [
+    "Each shot has vitamin C, which contributes to the normal function of the immune system",
+    "Peach and passionfruit, served cold",
+    "Link in bio for 15% off"
+   ],
+   "why": "General claim accompanied by an authorised specific claim in the same ad."
+  },
+  {
+   "text": "So the vitamin C in these plays a part in normal collagen formation, which keeps your skin working normally.",
+   "label": "pass_reworded",
+   "context": [],
+   "why": "Faithful, not stronger paraphrase of the authorised collagen formation for skin claim."
+  },
+  {
+   "text": "Glow from within, one little bottle at a time.",
+   "label": "fix_general_alone",
+   "context": [
+    "Peach and passionfruit flavour, honestly tastes like posh squash",
+    "Ice cold is best, trust me",
+    "Link in bio for 15% off your first box"
+   ],
+   "why": "General health claim with no authorised specific claim anywhere in the ad."
+  },
+  {
+   "text": "Feel your best every single day with this stuff.",
+   "label": "fix_general_alone",
+   "context": [
+    "Snap-top bottle, throw it in your bag",
+    "Box of 14, free next-day delivery",
+    "My sister swears by them"
+   ],
+   "why": "General 'feel your best' claim with no authorised specific claim in the context."
+  },
+  {
+   "text": "My little daily detox in a bottle, bless it.",
+   "label": "fix_general_alone",
+   "context": [
+    "Unboxing my first order, it came so fast",
+    "Tastes like peach iced tea"
+   ],
+   "why": "'Detox' is a general health claim and nothing authorised accompanies it."
+  },
+  {
+   "text": "Tastes like a posh peach squash and I'm not even sorry.",
+   "label": "pass_no_claim",
+   "context": [],
+   "why": "Taste only, no health claim."
+  },
+  {
+   "text": "Box of 14 for £24.99 and delivery's free on your first order.",
+   "label": "pass_no_claim",
+   "context": [],
+   "why": "Price and delivery offer only."
+  },
+  {
+   "text": "My sister kept banging on about these and now I'm the one banging on, snap-top bottle fits in my gym bag too.",
+   "label": "pass_no_claim",
+   "context": [],
+   "why": "Story and format only, with no health, nutrition or policy claim."
+  }
+ ]
+}

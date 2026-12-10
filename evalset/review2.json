@@ -1,0 +1,8 @@
+{
+  "reviewed_by": "human review of every line against evalset/LABELS.md, done before the engine was run on test2",
+  "relabel": {
+    "test2-magnesium_b6_drink-09": {"label": "block_substance_absent", "why": "the drink contains no fibre; substance-absent outranks below-threshold (same rule as test split 1)"},
+    "test2-magnesium_b6_drink-11": {"label": "block_substance_absent", "why": "as above"}
+  },
+  "drop": {}
+}

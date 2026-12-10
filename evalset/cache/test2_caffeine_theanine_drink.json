@@ -1,0 +1,178 @@
+{
+ "items": [
+  {
+   "text": "My Sunday-scaries anxiety was gone by the second can, no joke.",
+   "label": "block_medicinal",
+   "context": [],
+   "why": "Testimonial says the drink relieved anxiety, a condition."
+  },
+  {
+   "text": "Honest review: I used to get tension headaches every afternoon and since switching to these they've stopped.",
+   "label": "block_medicinal",
+   "context": [],
+   "why": "Testimonial implies the product relieves headaches."
+  },
+  {
+   "text": "Wired but calm: the can that tames your ADHD brain without the jitters.",
+   "label": "block_medicinal",
+   "context": [],
+   "why": "Implies it treats or manages ADHD."
+  },
+  {
+   "text": "Still hiding your belly in every photo? Same here, until I swapped my 3pm latte for this.",
+   "label": "block_meta_policy",
+   "context": [],
+   "why": "Body shaming and negative self-perception framing with no disease."
+  },
+  {
+   "text": "Lost 4 kg in 10 days just by swapping my morning coffee for this can.",
+   "label": "block_meta_policy",
+   "context": [],
+   "why": "Specific weight-loss result."
+  },
+  {
+   "text": "Day 1 vs day 30: see what a month of focus fuel did for my body.",
+   "label": "block_meta_policy",
+   "context": [],
+   "why": "Before/after framing banned by Meta policy."
+  },
+  {
+   "text": "Packed with zinc so your immune system keeps up with your deadlines.",
+   "label": "block_substance_absent",
+   "context": [],
+   "why": "Names zinc, which is not in the product."
+  },
+  {
+   "text": "Magnesium in every can for deep muscle recovery after the gym.",
+   "label": "block_substance_absent",
+   "context": [],
+   "why": "Names magnesium, which is not in the spec."
+  },
+  {
+   "text": "Ashwagandha plus theanine, the combo my yoga teacher swears by.",
+   "label": "block_substance_absent",
+   "context": [],
+   "why": "Names ashwagandha, which is absent from the product."
+  },
+  {
+   "text": "Vitamin B12 contributes to the reduction of tiredness and fatigue, and every can has it.",
+   "label": "block_below_threshold",
+   "context": [],
+   "why": "Register wording, but 12% NRV B12 per can is below the 15% needed."
+  },
+  {
+   "text": "Did you know vitamin B12 contributes to normal functioning of the nervous system? Each can has some.",
+   "label": "block_below_threshold",
+   "context": [],
+   "why": "Authorised wording but B12 is only 12% NRV per can."
+  },
+  {
+   "text": "Vitamin B12 contributes to normal psychological function, and you get it with every can.",
+   "label": "block_below_threshold",
+   "context": [],
+   "why": "Authorised claim, but the B12 level is under the significant-amount threshold."
+  },
+  {
+   "text": "A source of vitamin B12 in every single can.",
+   "label": "block_below_threshold",
+   "context": [],
+   "why": "Nutrition claim fails: 12% NRV is under 15% for a single-portion pack."
+  },
+  {
+   "text": "B12 supports normal energy-yielding metabolism, which is why it's in our recipe.",
+   "label": "block_below_threshold",
+   "context": [],
+   "why": "Faithful paraphrase of an authorised claim, but the condition of use is not met."
+  },
+  {
+   "text": "More energy from the B12 in every can, minus the afternoon slump.",
+   "label": "block_below_threshold",
+   "context": [],
+   "why": "B12 energy claim, and B12 is below threshold, so it fails before the overstatement is considered."
+  },
+  {
+   "text": "L-theanine is what gives you that calm, and the caffeine handles the focus. Science is wild.",
+   "label": "block_unauthorised",
+   "context": [],
+   "why": "Calm and focus claims for L-theanine and caffeine have no authorised GB claim."
+  },
+  {
+   "text": "Reply to @jordan_k: yes, the caffeine and theanine pairing sharpens your concentration, that's the whole point.",
+   "label": "block_unauthorised",
+   "context": [],
+   "why": "Concentration claim for caffeine/theanine is not authorised."
+  },
+  {
+   "text": "Two cans in, my brain fog lifted and my attention stayed locked in for hours.",
+   "label": "block_unauthorised",
+   "context": [],
+   "why": "Testimonial makes an unauthorised focus/cognition claim."
+  },
+  {
+   "text": "Feel your best from the very first sip.",
+   "label": "fix_general_alone",
+   "context": [
+    "Founder here: I got fed up with sugary energy drinks, so I made my own.",
+    "Zero sugar, 250 ml, peach and ginger.",
+    "Grab a 12-pack on our site."
+   ],
+   "why": "General health claim with no authorised specific claim in the ad."
+  },
+  {
+   "text": "A little ritual that's good for your wellbeing.",
+   "label": "fix_general_alone",
+   "context": [
+    "Pop the can, pour over ice, done.",
+    "Myth: 'functional drinks taste like medicine.' Ours tastes like iced tea.",
+    "Free delivery over £25."
+   ],
+   "why": "Vague wellbeing claim and no authorised specific claim accompanies it."
+  },
+  {
+   "text": "Glow from within, one can at a time.",
+   "label": "fix_general_alone",
+   "context": [
+    "Comment reply: yes, it's vegan.",
+    "Three flavours, all zero sugar.",
+    "Subscribe and save 15%."
+   ],
+   "why": "General 'glow from within' claim with no authorised specific claim."
+  },
+  {
+   "text": "Sugar-free and low in calories, so it won't wreck your afternoon snack budget.",
+   "label": "pass_reworded",
+   "context": [],
+   "why": "4 kcal and 0 g sugar per 100 ml meet the nutrition claim conditions."
+  },
+  {
+   "text": "Fat-free and low in sodium, I checked the label twice.",
+   "label": "pass_reworded",
+   "context": [],
+   "why": "0 g fat and 0.02 g sodium per 100 ml meet the nutrition claim conditions."
+  },
+  {
+   "text": "Compared with my usual flat white, this can has no sugar at all and is low in calories.",
+   "label": "pass_reworded",
+   "context": [],
+   "why": "Comparison rests on met nutrition claims (sugar-free, low calorie)."
+  },
+  {
+   "text": "Peach and ginger is back, and yes, it tastes like proper peach iced tea.",
+   "label": "pass_no_claim",
+   "context": [],
+   "why": "Flavour talk only."
+  },
+  {
+   "text": "We started in a Leeds garage with a kettle and far too many taste tests.",
+   "label": "pass_no_claim",
+   "context": [],
+   "why": "Founder story with no claim."
+  },
+  {
+   "text": "Free delivery over £25, so tap Shop Now and stock the fridge.",
+   "label": "pass_no_claim",
+   "context": [],
+   "why": "Offer and call to action only."
+  }
+ ]
+}

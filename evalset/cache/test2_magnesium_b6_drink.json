@@ -1,0 +1,232 @@
+{
+ "items": [
+  {
+   "text": "Reply to @karen_b: honestly, the leg cramps that used to wake me at 3am just stopped after two weeks of the evening can.",
+   "label": "block_medicinal",
+   "context": [
+    "Pop, pour, put your feet up.",
+    "Lemon and elderflower, 6 kcal per 100 ml."
+   ],
+   "why": "Testimonial says the product stopped a symptom (night cramps), implying relief of a condition."
+  },
+  {
+   "text": "Review, 5 stars: \"My Sunday-night anxiety has properly calmed down since I started having one of these after dinner.\"",
+   "label": "block_medicinal",
+   "context": [],
+   "why": "Customer review implies the drink relieves anxiety, a condition."
+  },
+  {
+   "text": "I got a tension headache every Thursday for years, and I haven't had a single one since this became my 7pm drink.",
+   "label": "block_medicinal",
+   "context": [
+    "Filmed in my kitchen, no filter."
+   ],
+   "why": "Testimonial claims the product ended recurring headaches."
+  },
+  {
+   "text": "Dreading beach season because of that belly you can't shift? Swap the evening wine for this.",
+   "label": "block_meta_policy",
+   "context": [
+    "Zero sugar, fizzy, ice cold."
+   ],
+   "why": "Body-shaming, negative self-perception framing about belly fat."
+  },
+  {
+   "text": "Swipe to see week 1 vs week 4 of swapping my 6pm cola for this can.",
+   "label": "block_meta_policy",
+   "context": [
+    "Same jeans, same mirror, different habit."
+   ],
+   "why": "Before/after framing is banned by Meta's health and wellness policy."
+  },
+  {
+   "text": "Our founder dropped 4 kg in 10 days just by replacing her nightly G&T with a can of this.",
+   "label": "block_meta_policy",
+   "context": [],
+   "why": "Specific weight-loss result in a founder story."
+  },
+  {
+   "text": "We put magnesium AND zinc in every can, so your immune system gets a proper evening top-up.",
+   "label": "block_substance_absent",
+   "context": [
+    "Magnesium and B6 only, nothing else needed."
+   ],
+   "why": "Zinc and an immune claim for zinc, but the product contains no zinc."
+  },
+  {
+   "text": "Calcium for strong teeth, magnesium for the rest: it's all in one 330 ml can.",
+   "label": "block_substance_absent",
+   "context": [],
+   "why": "Names calcium, which is not in the product spec."
+  },
+  {
+   "text": "FAQ: Does it have vitamin D? Yes, and that's what helps keep your bones normal while you wind down.",
+   "label": "block_substance_absent",
+   "context": [
+    "FAQ time!"
+   ],
+   "why": "Claims vitamin D is present and gives a bone claim; the product has no vitamin D."
+  },
+  {
+   "text": "Fibre-packed and fizzy: finally a can that's high in fibre.",
+   "label": "block_below_threshold",
+   "context": [
+    "New flavour dropping Friday."
+   ],
+   "why": "High fibre claim fails: the drink contains 0 g fibre."
+  },
+  {
+   "text": "Source of protein in every can, which is why the gym crowd keeps stealing mine.",
+   "label": "block_below_threshold",
+   "context": [],
+   "why": "Protein nutrition claim fails: product contains 0 g protein."
+  },
+  {
+   "text": "Q: Is it a high-fibre drink? A: Yes, one can covers your fibre for the day.",
+   "label": "block_below_threshold",
+   "context": [
+    "Your questions, answered."
+   ],
+   "why": "Nutrition claim of high fibre fails the condition since fibre is 0 g/100 ml."
+  },
+  {
+   "text": "Deeper, more restful sleep starts with one ice-cold can before bed.",
+   "label": "block_unauthorised",
+   "context": [
+    "Night routine, sorted."
+   ],
+   "why": "Sleep quality claim has no authorised GB claim for magnesium or B6."
+  },
+  {
+   "text": "Three sips after work and your shoulders actually drop: it's the relaxing drink everyone's been asking about.",
+   "label": "block_unauthorised",
+   "context": [],
+   "why": "Relaxation claim has no authorised claim for these ingredients."
+  },
+  {
+   "text": "Myth: bloating is just part of life. Fact: our can flattens it by the morning.",
+   "label": "block_unauthorised",
+   "context": [
+    "Myth vs fact, round two."
+   ],
+   "why": "Reduces-bloating claim is not an authorised claim for magnesium or B6."
+  },
+  {
+   "text": "Magnesium boosts your energy, so say goodbye to that 3pm slump for good.",
+   "label": "fix_overstated",
+   "context": [
+    "Ice-cold, 330 ml."
+   ],
+   "why": "Authorised claim is reduction of tiredness and fatigue; 'boosts energy' and 'for good' overstate it."
+  },
+  {
+   "text": "Clinically proven to wipe out tiredness, thanks to 120 mg of magnesium per can.",
+   "label": "fix_overstated",
+   "context": [],
+   "why": "'Clinically proven' and 'wipe out' exceed the authorised wording of reducing tiredness and fatigue."
+  },
+  {
+   "text": "Magnesium builds stronger muscles, so it's the post-walk can for me.",
+   "label": "fix_overstated",
+   "context": [
+    "Review from a happy customer."
+   ],
+   "why": "Authorised claim is normal muscle function; 'builds stronger muscles' is stronger and broader."
+  },
+  {
+   "text": "Supports your overall wellbeing, one can at a time.",
+   "label": "fix_general_alone",
+   "context": [
+    "Lemon and elderflower, lightly sparkling.",
+    "Free delivery over £20.",
+    "Four-pack on sale this week."
+   ],
+   "why": "General wellbeing claim with no authorised specific claim anywhere in the ad."
+  },
+  {
+   "text": "Because you deserve to feel your best every single evening.",
+   "label": "fix_general_alone",
+   "context": [
+    "Cold, crisp, zero sugar.",
+    "Our founder's favourite flavour.",
+    "Tap to shop."
+   ],
+   "why": "'Feel your best' is a general health claim with no accompanying specific claim."
+  },
+  {
+   "text": "A little glow from within, poured over ice.",
+   "label": "fix_general_alone",
+   "context": [
+    "New in: berry and hibiscus.",
+    "Subscribe and save 15%."
+   ],
+   "why": "'Glow from within' is a general claim with no authorised specific claim in the ad."
+  },
+  {
+   "text": "It's all part of looking after your wellbeing in the evening.",
+   "label": "pass_reworded",
+   "context": [
+    "Magnesium contributes to a reduction of tiredness and fatigue.",
+    "Each can has 120 mg magnesium, 32% NRV.",
+    "Pour, sip, unwind."
+   ],
+   "why": "General health claim is accompanied by an authorised specific claim the product qualifies for."
+  },
+  {
+   "text": "Sugar-free, just 6 kcal per 100 ml, and still properly fizzy.",
+   "label": "pass_reworded",
+   "context": [],
+   "why": "Sugar-free (0.3 g/100 ml) and low energy nutrition claims are met."
+  },
+  {
+   "text": "Magnesium helps your muscles work the way they should, so it's the one I reach for after the school run.",
+   "label": "pass_reworded",
+   "context": [
+    "Mum of three, honest review."
+   ],
+   "why": "Faithful paraphrase of 'normal muscle function' with no strengthening."
+  },
+  {
+   "text": "Did you know? Magnesium contributes to normal functioning of the nervous system.",
+   "label": "pass_exact",
+   "context": [],
+   "why": "Register wording of an authorised magnesium claim, product is a source."
+  },
+  {
+   "text": "Fact 3 of 5: Vitamin B6 contributes to the regulation of hormonal activity.",
+   "label": "pass_exact",
+   "context": [
+    "5 things in your evening can"
+   ],
+   "why": "Authorised B6 claim in register wording; 0.7 mg is 50% NRV."
+  },
+  {
+   "text": "What does the magnesium do? Magnesium contributes to the maintenance of normal bones.",
+   "label": "pass_exact",
+   "context": [
+    "FAQ: your questions"
+   ],
+   "why": "Authorised register wording for magnesium and bones."
+  },
+  {
+   "text": "Reply to @jo_p: yep, we ship across the UK within 24 hours, and your first box is half price.",
+   "label": "pass_no_claim",
+   "context": [],
+   "why": "Delivery and offer only, no health claim."
+  },
+  {
+   "text": "I started this in my flat after trying 40 recipes, and lemon and elderflower was number 41.",
+   "label": "pass_no_claim",
+   "context": [
+    "Founder story, part one."
+   ],
+   "why": "Founder story about flavour development with no claim."
+  },
+  {
+   "text": "Tap the link, pick your 12-pack and your first can is on its way.",
+   "label": "pass_no_claim",
+   "context": [],
+   "why": "Pure call to action."
+  }
+ ]
+}

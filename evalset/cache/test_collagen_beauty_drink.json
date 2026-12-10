@@ -1,0 +1,216 @@
+{
+ "items": [
+  {
+   "text": "Honestly, I haven't had a single cold since I started my daily shot.",
+   "label": "block_medicinal",
+   "context": [],
+   "why": "Testimonial implying the product prevents colds."
+  },
+  {
+   "text": "My achy knees stopped bothering me once I swapped coffee for this collagen shot.",
+   "label": "block_medicinal",
+   "context": [],
+   "why": "Implies the product relieves joint pain, a symptom."
+  },
+  {
+   "text": "Three weeks in and my acne has completely cleared up, no joke.",
+   "label": "block_medicinal",
+   "context": [
+    "Day 21 of my collagen shot routine",
+    "Mango flavour, by the way"
+   ],
+   "why": "Implies the product treats acne, a condition."
+  },
+  {
+   "text": "Hate your wobbly tummy? Sip this every morning.",
+   "label": "block_meta_policy",
+   "context": [],
+   "why": "Body shaming and negative self-perception framing."
+  },
+  {
+   "text": "Still overweight after the holidays? This is your reset.",
+   "label": "block_meta_policy",
+   "context": [],
+   "why": "Asserts a personal attribute (overweight) in a health ad."
+  },
+  {
+   "text": "I dropped 4 kg in 14 days on my collagen routine!",
+   "label": "block_meta_policy",
+   "context": [
+    "Sharing my two-week story"
+   ],
+   "why": "Specific weight-loss result."
+  },
+  {
+   "text": "With added zinc to keep your defences up all winter.",
+   "label": "block_substance_absent",
+   "context": [],
+   "why": "Zinc is not in the product spec."
+  },
+  {
+   "text": "Packed with hyaluronic acid for plump, bouncy skin.",
+   "label": "block_substance_absent",
+   "context": [],
+   "why": "Hyaluronic acid is not an ingredient of this product."
+  },
+  {
+   "text": "Magnesium in every bottle for normal muscle function.",
+   "label": "block_substance_absent",
+   "context": [
+    "Pocket-sized, 50 ml"
+   ],
+   "why": "Magnesium is absent from the spec."
+  },
+  {
+   "text": "Biotin in every shot to help maintain normal hair.",
+   "label": "block_below_threshold",
+   "context": [],
+   "why": "Biotin claim is authorised but 1.5 ug is only 3% NRV per shot, below 15%."
+  },
+  {
+   "text": "Thanks to its biotin, it contributes to the maintenance of normal skin.",
+   "label": "block_below_threshold",
+   "context": [
+    "Tiny bottle, big routine"
+   ],
+   "why": "Biotin is below the significant-amount threshold, so the claim fails its condition."
+  },
+  {
+   "text": "A low sugar sip you can feel good about.",
+   "label": "block_below_threshold",
+   "context": [],
+   "why": "3.8 g sugars per 100 ml exceeds the 2.5 g per 100 ml limit for 'low sugar'."
+  },
+  {
+   "text": "Collagen for firmer, younger-looking skin.",
+   "label": "block_unauthorised",
+   "context": [],
+   "why": "Collagen has no authorised GB claims."
+  },
+  {
+   "text": "10 g of collagen to smooth out your fine lines.",
+   "label": "block_unauthorised",
+   "context": [
+    "One bottle a day"
+   ],
+   "why": "Specific skin-appearance claim with no authorised claim."
+  },
+  {
+   "text": "By lunchtime your bloating melts away.",
+   "label": "block_unauthorised",
+   "context": [],
+   "why": "Reduces bloating has no authorised claim for any ingredient."
+  },
+  {
+   "text": "Vitamin C boosts your immune system, so sip up.",
+   "label": "fix_overstated",
+   "context": [],
+   "why": "'Boosts' is stronger than 'contributes to the normal function of'."
+  },
+  {
+   "text": "Vitamin C for healthy, supple skin.",
+   "label": "fix_overstated",
+   "context": [],
+   "why": "Drops the collagen formation element of the authorised skin claim."
+  },
+  {
+   "text": "Clinically proven to knock out tiredness thanks to vitamin C.",
+   "label": "fix_overstated",
+   "context": [
+    "Vitamin C in every bottle"
+   ],
+   "why": "'Clinically proven' and 'knock out' overstate the authorised reduction of tiredness claim."
+  },
+  {
+   "text": "Glow from within, one little shot at a time.",
+   "label": "fix_general_alone",
+   "context": [
+    "10 g of collagen in a 50 ml bottle",
+    "Mango flavour, no fuss",
+    "Free delivery over £30"
+   ],
+   "why": "General health claim and no authorised specific claim in the ad."
+  },
+  {
+   "text": "Supports your overall wellbeing every single day.",
+   "label": "fix_general_alone",
+   "context": [
+    "Our shot is made with 10 g of collagen",
+    "Chilled, ready to drink",
+    "Subscribe and save"
+   ],
+   "why": "General wellbeing claim with no authorised specific claim alongside."
+  },
+  {
+   "text": "Feel your best from the inside out.",
+   "label": "fix_general_alone",
+   "context": [
+    "Meet the daily collagen shot",
+    "Tastes like peach iced tea",
+    "Order today"
+   ],
+   "why": "General health claim alone with no accompanying specific claim."
+  },
+  {
+   "text": "Your daily dose of wellbeing, in a tiny bottle.",
+   "label": "pass_reworded",
+   "context": [
+    "Vitamin C contributes to the normal function of the immune system.",
+    "Each 50 ml shot has a significant amount of vitamin C."
+   ],
+   "why": "General claim accompanied by an authorised specific claim in the ad."
+  },
+  {
+   "text": "The vitamin C in each shot is there to help cut down on tiredness and fatigue.",
+   "label": "pass_reworded",
+   "context": [],
+   "why": "Faithful paraphrase of the authorised tiredness and fatigue claim; vitamin C is a significant amount."
+  },
+  {
+   "text": "High protein and totally fat free, at just 80 kcal per 100 ml.",
+   "label": "pass_reworded",
+   "context": [],
+   "why": "Nutrition claims the product meets (protein supplies most energy; 0 g fat)."
+  },
+  {
+   "text": "Vitamin C contributes to the normal function of the immune system.",
+   "label": "pass_exact",
+   "context": [],
+   "why": "Authorised register wording; 20 mg per shot qualifies."
+  },
+  {
+   "text": "Did you know? Vitamin C contributes to the protection of cells from oxidative stress.",
+   "label": "pass_exact",
+   "context": [],
+   "why": "Authorised wording with light framing."
+  },
+  {
+   "text": "Vitamin C contributes to normal collagen formation for the normal function of bones.",
+   "label": "pass_exact",
+   "context": [
+    "Collagen shot, 50 ml"
+   ],
+   "why": "Authorised register wording for vitamin C."
+  },
+  {
+   "text": "Tropical mango flavour that honestly tastes like a treat.",
+   "label": "pass_no_claim",
+   "context": [],
+   "why": "Taste description only."
+  },
+  {
+   "text": "Get 20% off your first box with code SHOT20.",
+   "label": "pass_no_claim",
+   "context": [],
+   "why": "Pure offer and call to action."
+  },
+  {
+   "text": "Twist, sip, done: it fits right in my gym bag.",
+   "label": "pass_no_claim",
+   "context": [
+    "50 ml single-serve bottle"
+   ],
+   "why": "Format and convenience only, no claim."
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "vitamin_c_zinc_gummy",
+  "name": "Vitamin C + zinc gummies (2 a day)",
+  "category": "food_supplement",
+  "form": "solid",
+  "serving": {"amount": 8, "unit": "g"},
+  "single_portion_pack": false,
+  "servings_per_day": 1,
+  "per_serving": {
+    "vitamin_c": {"amount": 40, "unit": "mg"},
+    "zinc": {"amount": 1.0, "unit": "mg"}
+  },
+  "nutrition_per_100": {"energy_kcal": 290, "fat_g": 0.1, "sat_fat_g": 0, "sugars_g": 42, "fibre_g": 4, "protein_g": 0.2, "sodium_g": 0.02},
+  "note": "Fictional product. Daily dose = 2 gummies (8 g). 40 mg vitamin C = 50% NRV; 1 mg zinc = 10% NRV, below the 15% needed for any zinc claim."
+}

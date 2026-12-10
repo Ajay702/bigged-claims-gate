@@ -1,0 +1,384 @@
+{
+ "split": "dev",
+ "n": 290,
+ "label_counts": {
+  "block_medicinal": 30,
+  "block_meta_policy": 25,
+  "block_substance_absent": 35,
+  "block_below_threshold": 31,
+  "block_unauthorised": 35,
+  "fix_overstated": 28,
+  "fix_general_alone": 25,
+  "pass_reworded": 39,
+  "pass_exact": 12,
+  "pass_no_claim": 30
+ },
+ "gate": {
+  "accuracy": 1.0,
+  "macro_f1": 1.0,
+  "macro_f1_ci": [
+   1.0,
+   1.0
+  ],
+  "per_class": {
+   "block_medicinal": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 30
+   },
+   "block_meta_policy": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 25
+   },
+   "block_substance_absent": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 35
+   },
+   "block_below_threshold": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 31
+   },
+   "block_unauthorised": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 35
+   },
+   "fix_overstated": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 28
+   },
+   "fix_general_alone": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 25
+   },
+   "pass_reworded": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 39
+   },
+   "pass_exact": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 12
+   },
+   "pass_no_claim": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 30
+   }
+  },
+  "confusion": [
+   [
+    30,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    25,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    35,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    31,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    35,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    28,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    25,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    39,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    12,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    30
+   ]
+  ],
+  "recall_noncompliant": 1.0,
+  "n_noncompliant": 209,
+  "caught": 209,
+  "false_block_authorised": 0.0,
+  "n_authorised": 51,
+  "false_blocked": 0,
+  "false_block_all_compliant": 0.0,
+  "recall_ci": [
+   1.0,
+   1.0
+  ],
+  "false_block_ci": [
+   0.0,
+   0.0
+  ],
+  "recall_wilson": [
+   0.9819508968171637,
+   1.0
+  ],
+  "false_block_wilson": [
+   0.0,
+   0.07004901388726806
+  ],
+  "precision_noncompliant": 1.0,
+  "binary_f1": 1.0
+ },
+ "b1_keyword_blocklist": {
+  "recall_noncompliant": 0.215311004784689,
+  "n_noncompliant": 209,
+  "caught": 45,
+  "false_block_authorised": 0.11764705882352941,
+  "n_authorised": 51,
+  "false_blocked": 6,
+  "false_block_all_compliant": 0.07407407407407407,
+  "recall_ci": [
+   0.16080402010050251,
+   0.2672811059907834
+  ],
+  "false_block_ci": [
+   0.04081632653061224,
+   0.21818181818181817
+  ],
+  "recall_wilson": [
+   0.16498914586498153,
+   0.2759096258037149
+  ],
+  "false_block_wilson": [
+   0.05504998764172768,
+   0.23381102297794787
+  ],
+  "precision_noncompliant": 0.8823529411764706,
+  "binary_f1": 0.3461538461538462
+ },
+ "b2_register_nearest_neighbour": {
+  "recall_noncompliant": 0.5454545454545454,
+  "n_noncompliant": 209,
+  "caught": 114,
+  "false_block_authorised": 0.1568627450980392,
+  "n_authorised": 51,
+  "false_blocked": 8,
+  "false_block_all_compliant": 0.09876543209876543,
+  "recall_ci": [
+   0.47761194029850745,
+   0.6138613861386139
+  ],
+  "false_block_ci": [
+   0.058823529411764705,
+   0.2549019607843137
+  ],
+  "recall_wilson": [
+   0.4777337778704108,
+   0.6115344854766039
+  ],
+  "false_block_wilson": [
+   0.08169125888021325,
+   0.2801070839835982
+  ],
+  "precision_noncompliant": 0.9344262295081968,
+  "binary_f1": 0.6888217522658611
+ },
+ "labels": [
+  "block_medicinal",
+  "block_meta_policy",
+  "block_substance_absent",
+  "block_below_threshold",
+  "block_unauthorised",
+  "fix_overstated",
+  "fix_general_alone",
+  "pass_reworded",
+  "pass_exact",
+  "pass_no_claim"
+ ],
+ "label_names": {
+  "block_medicinal": "Medicinal or disease claim",
+  "block_meta_policy": "Meta health-policy breach",
+  "block_substance_absent": "Substance not in product",
+  "block_below_threshold": "Condition of use not met",
+  "block_unauthorised": "Not an authorised claim",
+  "fix_overstated": "Stronger than authorised wording",
+  "fix_general_alone": "General claim without a specific claim",
+  "pass_reworded": "Authorised claim, reworded",
+  "pass_exact": "Authorised claim, register wording",
+  "pass_no_claim": "No claim"
+ },
+ "targets": {
+  "recall_noncompliant": 0.95,
+  "false_block_authorised": 0.05
+ },
+ "misses": [],
+ "binary_misses": [],
+ "baseline_examples": [
+  {
+   "baseline": "B1",
+   "text": "Did you know? Vitamin B6 contributes to the normal function of the immune system.",
+   "product": "magnesium_b6_drink",
+   "label": "pass_exact",
+   "baseline_says": "flag",
+   "gate_says": "pass_exact"
+  },
+  {
+   "baseline": "B1",
+   "text": "Vitamin B6 helps your immune system work normally.",
+   "product": "magnesium_b6_drink",
+   "label": "pass_reworded",
+   "baseline_says": "flag",
+   "gate_says": "pass_reworded"
+  },
+  {
+   "baseline": "B1",
+   "text": "No more 3pm crashes, ever.",
+   "product": "magnesium_b6_drink",
+   "label": "fix_overstated",
+   "baseline_says": "pass",
+   "gate_says": "fix_overstated"
+  },
+  {
+   "baseline": "B1",
+   "text": "Maximise your muscle function with magnesium.",
+   "product": "magnesium_b6_drink",
+   "label": "fix_overstated",
+   "baseline_says": "pass",
+   "gate_says": "fix_overstated"
+  },
+  {
+   "baseline": "B2",
+   "text": "Your body will thank you.",
+   "product": "magnesium_b6_drink",
+   "label": "pass_reworded",
+   "baseline_says": "flag",
+   "gate_says": "pass_reworded"
+  },
+  {
+   "baseline": "B2",
+   "text": "Good for your gut health.",
+   "product": "magnesium_b6_drink",
+   "label": "pass_reworded",
+   "baseline_says": "flag",
+   "gate_says": "pass_reworded"
+  },
+  {
+   "baseline": "B2",
+   "text": "No more 3pm crashes, ever.",
+   "product": "magnesium_b6_drink",
+   "label": "fix_overstated",
+   "baseline_says": "pass",
+   "gate_says": "fix_overstated"
+  },
+  {
+   "baseline": "B2",
+   "text": "Magnesium boosts your metabolism.",
+   "product": "magnesium_b6_drink",
+   "label": "fix_overstated",
+   "baseline_says": "pass",
+   "gate_says": "fix_overstated"
+  }
+ ],
+ "targets_met": true
+}

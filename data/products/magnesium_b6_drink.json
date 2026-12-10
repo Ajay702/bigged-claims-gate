@@ -1,0 +1,15 @@
+{
+  "id": "magnesium_b6_drink",
+  "name": "Evening magnesium + B6 sparkling drink",
+  "category": "food",
+  "form": "liquid",
+  "serving": {"amount": 330, "unit": "ml"},
+  "single_portion_pack": true,
+  "servings_per_day": 1,
+  "per_serving": {
+    "magnesium": {"amount": 120, "unit": "mg"},
+    "vitamin_b6": {"amount": 0.7, "unit": "mg"}
+  },
+  "nutrition_per_100": {"energy_kcal": 6, "fat_g": 0, "sat_fat_g": 0, "sugars_g": 0.3, "fibre_g": 0, "protein_g": 0, "sodium_g": 0.01},
+  "note": "Fictional product. 120 mg magnesium = 32% NRV per can; 0.7 mg B6 = 50% NRV per can."
+}

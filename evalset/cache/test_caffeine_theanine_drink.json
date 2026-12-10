@@ -1,0 +1,204 @@
+{
+ "items": [
+  {
+   "text": "Honestly, my anxiety has settled since I swapped my morning coffee for this.",
+   "label": "block_medicinal",
+   "context": [],
+   "why": "Testimonial implying the drink relieves anxiety, a condition."
+  },
+  {
+   "text": "No more tension headaches by 3pm. This can sorted them.",
+   "label": "block_medicinal",
+   "context": [],
+   "why": "Implies the product relieves headaches."
+  },
+  {
+   "text": "Brain fog and ADHD days? Pop one of these open and feel the difference.",
+   "label": "block_medicinal",
+   "context": [
+    "Meet the can that gets me through work."
+   ],
+   "why": "Implies the product treats ADHD symptoms."
+  },
+  {
+   "text": "Tired of that belly bulge? Swap your latte for this.",
+   "label": "block_meta_policy",
+   "context": [],
+   "why": "Body shaming and negative self-perception framing."
+  },
+  {
+   "text": "I dropped 4 kg in two weeks just by switching my afternoon drink.",
+   "label": "block_meta_policy",
+   "context": [],
+   "why": "Specific weight-loss result is prohibited by Meta policy."
+  },
+  {
+   "text": "Are you overweight and exhausted? Here's your 3pm fix.",
+   "label": "block_meta_policy",
+   "context": [],
+   "why": "Asserts a personal attribute (overweight) and shames it."
+  },
+  {
+   "text": "With zinc to keep your immune system ticking over.",
+   "label": "block_substance_absent",
+   "context": [],
+   "why": "Names zinc, which is not in the product."
+  },
+  {
+   "text": "Loaded with vitamin C so you can shrug off the office bugs.",
+   "label": "block_substance_absent",
+   "context": [],
+   "why": "Vitamin C is absent from the spec (and the claim is also medicinal-leaning)."
+  },
+  {
+   "text": "Magnesium in every can for normal muscle function.",
+   "label": "block_substance_absent",
+   "context": [
+    "Cold, crisp, ready in your bag."
+   ],
+   "why": "Names magnesium, which is not in this product."
+  },
+  {
+   "text": "Packed with B12 to help reduce tiredness and fatigue.",
+   "label": "block_below_threshold",
+   "context": [],
+   "why": "Matches an authorised B12 claim but 0.3 µg is only 12% NRV, below 15%."
+  },
+  {
+   "text": "A great source of vitamin B12 in every single can.",
+   "label": "block_below_threshold",
+   "context": [],
+   "why": "'Source of' nutrition claim needs 15% NRV; this has 12%."
+  },
+  {
+   "text": "B12 for normal energy-yielding metabolism, one can a day.",
+   "label": "block_below_threshold",
+   "context": [
+    "Crack it open at your desk."
+   ],
+   "why": "Authorised wording, but the product fails the 15% NRV condition."
+  },
+  {
+   "text": "L-theanine takes the edge off so you can stay calm and locked in.",
+   "label": "block_unauthorised",
+   "context": [],
+   "why": "No authorised GB claim for L-theanine and calm."
+  },
+  {
+   "text": "Caffeine plus theanine for sharper concentration, no waiting.",
+   "label": "block_unauthorised",
+   "context": [],
+   "why": "Caffeine and L-theanine concentration claims are not authorised."
+  },
+  {
+   "text": "Finally, a can that gets your attention span through the afternoon slump.",
+   "label": "block_unauthorised",
+   "context": [],
+   "why": "Specific focus/attention claim with no authorised claim for the ingredients."
+  },
+  {
+   "text": "Zero calories, all the lift.",
+   "label": "fix_overstated",
+   "context": [],
+   "why": "Product has 4 kcal/100 ml; 'zero calories' overstates the permitted 'low energy' claim."
+  },
+  {
+   "text": "Totally salt-free, so there's nothing in it but the good stuff.",
+   "label": "fix_overstated",
+   "context": [],
+   "why": "Contains 0.02 g sodium/100 ml; 'salt-free' overstates 'low sodium'."
+  },
+  {
+   "text": "Ultra-low calorie, basically just fizzy air.",
+   "label": "fix_overstated",
+   "context": [],
+   "why": "Overstates the authorised 'low energy' nutrition claim."
+  },
+  {
+   "text": "Support your wellbeing, one can at a time.",
+   "label": "fix_general_alone",
+   "context": [
+    "New flavour: Peach Iced Tea.",
+    "Grab a 12-pack on our site.",
+    "Chilled, crisp, and ready to go."
+   ],
+   "why": "General wellbeing claim with no authorised specific claim in the ad."
+  },
+  {
+   "text": "Feel your best every single day.",
+   "label": "fix_general_alone",
+   "context": [
+    "Our 250 ml cans slip into any bag.",
+    "Free delivery over £25.",
+    "Order now."
+   ],
+   "why": "General health claim with no accompanying authorised specific claim."
+  },
+  {
+   "text": "It's honestly so good for your mind and body.",
+   "label": "fix_general_alone",
+   "context": [
+    "I bought a box on a whim.",
+    "Lemon and ginger is my favourite.",
+    "Cold from the fridge, perfect."
+   ],
+   "why": "Unspecific general health claim, no authorised specific claim in context."
+  },
+  {
+   "text": "Not a single gram of sugar in the can.",
+   "label": "pass_reworded",
+   "context": [],
+   "why": "Faithful paraphrase of 'sugar-free'; product has 0 g sugars."
+  },
+  {
+   "text": "Under 5 calories per 100 ml, so it counts as a low-energy drink.",
+   "label": "pass_reworded",
+   "context": [],
+   "why": "Meets the 'low energy' condition (≤20 kcal/100 ml)."
+  },
+  {
+   "text": "Hardly any sodium in here, it's a low-sodium drink.",
+   "label": "pass_reworded",
+   "context": [],
+   "why": "0.02 g sodium/100 ml meets 'low sodium' (≤0.12 g)."
+  },
+  {
+   "text": "Did you know? It's sugar-free.",
+   "label": "pass_exact",
+   "context": [],
+   "why": "Register wording 'sugar-free'; product has 0 g sugars. No health claim qualifies, so a nutrition claim is used."
+  },
+  {
+   "text": "Fat-free, and proud of it.",
+   "label": "pass_exact",
+   "context": [],
+   "why": "Authorised nutrition claim 'fat-free'; product has 0 g fat."
+  },
+  {
+   "text": "Low sodium. No added sugars. Just a can.",
+   "label": "pass_exact",
+   "context": [],
+   "why": "Register wording for low sodium and no added sugars, both met."
+  },
+  {
+   "text": "Peach iced tea flavour that actually tastes like peach.",
+   "label": "pass_no_claim",
+   "context": [],
+   "why": "Taste/flavour only."
+  },
+  {
+   "text": "Get 15% off your first 12-pack with code CANDO.",
+   "label": "pass_no_claim",
+   "context": [],
+   "why": "Pure offer, no claim."
+  },
+  {
+   "text": "Pop it in your bag, it's the 250 ml can that fits any cup holder.",
+   "label": "pass_no_claim",
+   "context": [
+    "Free next-day delivery."
+   ],
+   "why": "Describes format only."
+  }
+ ]
+}

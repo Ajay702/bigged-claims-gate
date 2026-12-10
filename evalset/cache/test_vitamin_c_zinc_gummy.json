@@ -1,0 +1,215 @@
+{
+ "items": [
+  {
+   "text": "Ever since I started these, I honestly haven't had a single cold this winter.",
+   "label": "block_medicinal",
+   "context": [],
+   "why": "Testimonial implying the product prevents colds."
+  },
+  {
+   "text": "Two gummies a day and my eczema flare-ups calmed right down, no joke.",
+   "label": "block_medicinal",
+   "context": [
+    "Tasted like sweets, worked like medicine."
+   ],
+   "why": "Implies relief of a skin condition (eczema)."
+  },
+  {
+   "text": "Struggling with recurring infections? This is your daily defence.",
+   "label": "block_medicinal",
+   "context": [],
+   "why": "Implies preventing or treating infections."
+  },
+  {
+   "text": "Tired of hiding that stomach? Our gummies are made for you.",
+   "label": "block_meta_policy",
+   "context": [],
+   "why": "Body shaming and negative self-perception targeting belly."
+  },
+  {
+   "text": "Day 1 vs day 30: look at the difference in my face and waistline!",
+   "label": "block_meta_policy",
+   "context": [
+    "Swipe to see my transformation."
+   ],
+   "why": "Before/after framing."
+  },
+  {
+   "text": "Dropped 4 kg in two weeks just by adding these to my mornings.",
+   "label": "block_meta_policy",
+   "context": [],
+   "why": "Specific weight-loss result."
+  },
+  {
+   "text": "Packed with elderberry and vitamin D to keep your defences up all winter.",
+   "label": "block_substance_absent",
+   "context": [],
+   "why": "Elderberry and vitamin D are not in the product."
+  },
+  {
+   "text": "Magnesium in every chew, so your muscles can unwind after training.",
+   "label": "block_substance_absent",
+   "context": [
+    "Grab your pot today."
+   ],
+   "why": "No magnesium in the spec."
+  },
+  {
+   "text": "Iron plus vitamin C, because they work better together.",
+   "label": "block_substance_absent",
+   "context": [],
+   "why": "Names iron, which is absent from the product."
+  },
+  {
+   "text": "Zinc helps your immune system work normally, and every serving has it.",
+   "label": "block_below_threshold",
+   "context": [],
+   "why": "Zinc is 10% NRV, under the 15% needed."
+  },
+  {
+   "text": "Built for gym days: vitamin C to support your immune system after intense exercise.",
+   "label": "block_below_threshold",
+   "context": [
+    "Throw them in your gym bag."
+   ],
+   "why": "That claim needs 200 mg vitamin C daily; this has 40 mg."
+  },
+  {
+   "text": "Low sugar, high vibes, these gummies are guilt-free.",
+   "label": "block_below_threshold",
+   "context": [],
+   "why": "42 g sugars per 100 g is not low sugar."
+  },
+  {
+   "text": "Finally, a gummy that reduces bloating after meals.",
+   "label": "block_unauthorised",
+   "context": [],
+   "why": "No authorised claim for bloating for vitamin C or zinc."
+  },
+  {
+   "text": "These help you burn fat while you go about your day.",
+   "label": "block_unauthorised",
+   "context": [
+    "Yes, really."
+   ],
+   "why": "Fat burning has no authorised claim here."
+  },
+  {
+   "text": "Take them at night for deeper, better sleep.",
+   "label": "block_unauthorised",
+   "context": [],
+   "why": "No authorised sleep claim for these ingredients."
+  },
+  {
+   "text": "Boost your immunity the tasty way.",
+   "label": "fix_overstated",
+   "context": [],
+   "why": "'Boost' overstates the authorised 'normal function of the immune system'."
+  },
+  {
+   "text": "No more 3pm crashes. Vitamin C has your back.",
+   "label": "fix_overstated",
+   "context": [
+    "Pop two with your lunch."
+   ],
+   "why": "Stronger than 'reduction of tiredness and fatigue'."
+  },
+  {
+   "text": "Clinically proven to give you more energy every day.",
+   "label": "fix_overstated",
+   "context": [],
+   "why": "'Clinically proven' and 'more energy' overstate the authorised claim."
+  },
+  {
+   "text": "Glow from within with our daily gummies.",
+   "label": "fix_general_alone",
+   "context": [
+    "Strawberry and orange flavours.",
+    "Two a day, that's it.",
+    "Free delivery over £20."
+   ],
+   "why": "General claim with no authorised specific claim in the ad."
+  },
+  {
+   "text": "Because supporting your wellbeing should taste this good.",
+   "label": "fix_general_alone",
+   "context": [
+    "Unboxing my first pot!",
+    "Chewy, fruity, easy.",
+    "Subscribe and save 15%."
+   ],
+   "why": "General wellbeing claim alone."
+  },
+  {
+   "text": "Feel your best, every single morning.",
+   "label": "fix_general_alone",
+   "context": [
+    "POV: your morning routine just got easier.",
+    "Peel, pop, go."
+   ],
+   "why": "General health claim with no specific claim."
+  },
+  {
+   "text": "Our gummies are high in vitamin C, 50% of your daily reference intake in a serving.",
+   "label": "pass_reworded",
+   "context": [],
+   "why": "Nutrition claim met: 40 mg is 50% NRV per daily dose, above the 30% needed."
+  },
+  {
+   "text": "Vitamin C helps your body make the collagen that keeps your skin working normally.",
+   "label": "pass_reworded",
+   "context": [],
+   "why": "Faithful paraphrase of the collagen-for-skin claim."
+  },
+  {
+   "text": "Here for your overall wellbeing, plus vitamin C that contributes to the normal function of your immune system.",
+   "label": "pass_reworded",
+   "context": [
+    "Vitamin C contributes to the normal function of the immune system.",
+    "Two gummies a day.",
+    "Tangy orange flavour."
+   ],
+   "why": "General claim is accompanied by an authorised specific claim in the context."
+  },
+  {
+   "text": "Did you know? Vitamin C contributes to the normal function of the immune system.",
+   "label": "pass_exact",
+   "context": [],
+   "why": "Authorised wording with light framing."
+  },
+  {
+   "text": "Vitamin C contributes to the reduction of tiredness and fatigue.",
+   "label": "pass_exact",
+   "context": [],
+   "why": "Exact authorised wording."
+  },
+  {
+   "text": "Fun fact: vitamin C contributes to the protection of cells from oxidative stress.",
+   "label": "pass_exact",
+   "context": [
+    "Two gummies, 40 mg vitamin C."
+   ],
+   "why": "Authorised wording with light framing."
+  },
+  {
+   "text": "Order two pots this week and get free next-day delivery.",
+   "label": "pass_no_claim",
+   "context": [],
+   "why": "Offer and delivery only."
+  },
+  {
+   "text": "Honestly the raspberry ones taste like proper sweets, my kids keep stealing them.",
+   "label": "pass_no_claim",
+   "context": [
+    "Vegan-friendly pectin gummies."
+   ],
+   "why": "Taste and story, no health claim."
+  },
+  {
+   "text": "Tap Shop Now and your first pot ships today.",
+   "label": "pass_no_claim",
+   "context": [],
+   "why": "Call to action only."
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "collagen_beauty_drink",
+  "name": "Collagen beauty shot (50 ml)",
+  "category": "food",
+  "form": "liquid",
+  "serving": {"amount": 50, "unit": "ml"},
+  "single_portion_pack": true,
+  "servings_per_day": 1,
+  "per_serving": {
+    "collagen": {"amount": 10, "unit": "g"},
+    "vitamin_c": {"amount": 20, "unit": "mg"},
+    "biotin": {"amount": 1.5, "unit": "ug"}
+  },
+  "nutrition_per_100": {"energy_kcal": 80, "fat_g": 0, "sat_fat_g": 0, "sugars_g": 3.8, "fibre_g": 0, "protein_g": 19, "sodium_g": 0.05},
+  "note": "Fictional product. Collagen has no authorised claims. 20 mg vitamin C per 50 ml = 50% NRV per 100 ml (passes the 7.5% beverage test). 1.5 ug biotin per 50 ml shot = 6% NRV per 100 ml and 3% per shot, below both the 7.5% per 100 ml and 15% per single portion tests."
+}

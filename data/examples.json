@@ -1,0 +1,14 @@
+[
+  {"id": "mg-bold", "product": "magnesium_b6_drink", "title": "Evening drink, bold variant",
+   "script": "Are you overweight and tired of it?\nThis can boosts your energy and banishes the 3pm crash for good.\nPacked with zinc to keep your immune system strong.\nSugar free and only 20 calories a can.\nTap the link to try it."},
+  {"id": "mg-clean", "product": "magnesium_b6_drink", "title": "Evening drink, compliant variant",
+   "script": "Long day? Crack one open at 7pm.\nMagnesium contributes to a reduction of tiredness and fatigue.\nVitamin B6 helps your immune system work normally.\nA little ritual for your wellbeing.\nSugar free and only 20 calories a can."},
+  {"id": "gummy", "product": "vitamin_c_zinc_gummy", "title": "Vitamin C + zinc gummies",
+   "script": "I haven't had a single cold since I started these.\nZinc contributes to the normal function of the immune system.\nVitamin C helps reduce tiredness and fatigue.\nLow in sugar and tastes like proper sweets."},
+  {"id": "fibre", "product": "fibre_powder", "title": "Fibre powder",
+   "script": "Lost 4 kg in 14 days, just my morning scoop.\nGlucomannan helps you lose weight as part of a calorie-controlled diet.\nHigh in fibre, with 6.5 g per scoop.\nOat fibre helps increase faecal bulk."},
+  {"id": "focus", "product": "caffeine_theanine_drink", "title": "Focus drink",
+   "script": "Laser focus without the jitters.\nL-theanine helps you stay calm under pressure.\nWith vitamin B12 to help reduce tiredness.\nZero sugar, zero calories."},
+  {"id": "collagen", "product": "collagen_beauty_drink", "title": "Collagen shot",
+   "script": "Collagen for glowing, younger-looking skin.\nVitamin C contributes to normal collagen formation for the normal function of skin.\nBiotin supports normal hair.\nGlow from within, one shot a day."}
+]

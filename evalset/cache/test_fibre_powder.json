@@ -1,0 +1,249 @@
+{
+ "items": [
+  {
+   "text": "My IBS flares used to ruin every weekend, but two scoops a day and I'm sorted.",
+   "label": "block_medicinal",
+   "context": [
+    "Stirred into porridge, my morning routine",
+    "Honestly, no more hiding in the loo"
+   ],
+   "why": "Testimonial implies the product treats IBS, a disease/condition."
+  },
+  {
+   "text": "Constipation? Meet the scoop that finally relieves it.",
+   "label": "block_medicinal",
+   "context": [
+    "Mix with water, wait two minutes"
+   ],
+   "why": "Claims to relieve constipation, a symptom/condition."
+  },
+  {
+   "text": "Since I started this, my doctor says my cholesterol numbers are back in the green.",
+   "label": "block_medicinal",
+   "context": [
+    "Three months in and I feel brilliant"
+   ],
+   "why": "Testimonial implies it treats high cholesterol, a medical condition."
+  },
+  {
+   "text": "Sick of that belly fat hanging over your jeans? Time to do something about it.",
+   "label": "block_meta_policy",
+   "context": [
+    "Meet our oat fibre powder"
+   ],
+   "why": "Body-shaming, negative self-perception framing banned by Meta."
+  },
+  {
+   "text": "Lost 4 kg in 14 days, no gym, just my morning scoop.",
+   "label": "block_meta_policy",
+   "context": [
+    "Real results from real customers"
+   ],
+   "why": "Specific weight-loss result is prohibited by Meta policy."
+  },
+  {
+   "text": "Swipe to see my before and after: three weeks of fibre shakes.",
+   "label": "block_meta_policy",
+   "context": [
+    "Ignore the lighting, this is genuinely me"
+   ],
+   "why": "Before/after framing breaks Meta's health and wellness policy."
+  },
+  {
+   "text": "Packed with live probiotics to keep your gut flora thriving.",
+   "label": "block_substance_absent",
+   "context": [
+    "One scoop, twice a day"
+   ],
+   "why": "Product contains no probiotics."
+  },
+  {
+   "text": "Added zinc to help your immune system keep up with winter.",
+   "label": "block_substance_absent",
+   "context": [
+    "Our winter bundle is live"
+   ],
+   "why": "No zinc in the product spec."
+  },
+  {
+   "text": "Plus psyllium husk, the classic for a happy digestive tract.",
+   "label": "block_substance_absent",
+   "context": [
+    "Oat fibre and glucomannan, nothing else"
+   ],
+   "why": "Psyllium husk is not an ingredient of this product."
+  },
+  {
+   "text": "Glucomannan helps you lose weight, and every scoop has it.",
+   "label": "block_below_threshold",
+   "context": [
+    "Two 12 g scoops a day"
+   ],
+   "why": "Weight-loss claim needs 3 g a day; two scoops give only 2 g."
+  },
+  {
+   "text": "Two scoops daily and your blood cholesterol stays at a normal level, thanks to glucomannan.",
+   "label": "block_below_threshold",
+   "context": [
+    "Mix into yoghurt or water"
+   ],
+   "why": "Cholesterol claim needs 4 g glucomannan a day; product gives 2 g."
+  },
+  {
+   "text": "Low fat, so you can scoop guilt-free.",
+   "label": "block_below_threshold",
+   "context": [
+    "3.1 g fat per 100 g, if you're curious"
+   ],
+   "why": "Low fat needs 3 g or less per 100 g; product has 3.1 g."
+  },
+  {
+   "text": "Honestly this stuff burns fat while you get on with your day.",
+   "label": "block_unauthorised",
+   "context": [
+    "I just stir it into my coffee"
+   ],
+   "why": "No authorised claim for fat burning."
+  },
+  {
+   "text": "Say goodbye to bloat in just a few days!",
+   "label": "block_unauthorised",
+   "context": [
+    "Tastes like nothing, which I love"
+   ],
+   "why": "Reduces bloating has no authorised claim for these ingredients."
+  },
+  {
+   "text": "The fibre that feeds your good gut bacteria, so your microbiome can flourish.",
+   "label": "block_unauthorised",
+   "context": [
+    "Plant-based and vegan"
+   ],
+   "why": "Microbiome/prebiotic claim is not authorised."
+  },
+  {
+   "text": "Clinically proven to get your digestion moving fast.",
+   "label": "fix_overstated",
+   "context": [
+    "Oat fibre, 6.5 g per scoop"
+   ],
+   "why": "Overstates the faecal bulk claim with clinically proven and fast."
+  },
+  {
+   "text": "Oat fibre supercharges your whole digestive system.",
+   "label": "fix_overstated",
+   "context": [
+    "Our top seller this month"
+   ],
+   "why": "'Supercharges' and 'whole system' go beyond increasing faecal bulk."
+  },
+  {
+   "text": "Our oat fibre instantly bulks up your stool, no waiting around.",
+   "label": "fix_overstated",
+   "context": [
+    "Two scoops a day"
+   ],
+   "why": "'Instantly' overstates the authorised faecal bulk claim."
+  },
+  {
+   "text": "Support your gut health the easy way.",
+   "label": "fix_general_alone",
+   "context": [
+    "Just add water and stir",
+    "Free delivery over £30"
+   ],
+   "why": "General health claim with no authorised specific claim in the ad."
+  },
+  {
+   "text": "Feel your best from the inside out.",
+   "label": "fix_general_alone",
+   "context": [
+    "Unflavoured, vegan, UK-made",
+    "Try your first tub today"
+   ],
+   "why": "General wellbeing claim alone, no specific authorised claim."
+  },
+  {
+   "text": "A little scoop for your everyday wellbeing.",
+   "label": "fix_general_alone",
+   "context": [
+    "Pop it in a smoothie",
+    "Tub lasts about a month"
+   ],
+   "why": "General claim with no accompanying authorised specific claim."
+  },
+  {
+   "text": "Because a happy gut matters to us all.",
+   "label": "pass_reworded",
+   "context": [
+    "Oat grain fibre contributes to an increase in faecal bulk.",
+    "High fibre: 62 g per 100 g"
+   ],
+   "why": "General claim accompanied by an authorised specific claim in context."
+  },
+  {
+   "text": "Oat fibre helps add bulk to your stools.",
+   "label": "pass_reworded",
+   "context": [
+    "Each 12 g scoop has 6.5 g of oat fibre"
+   ],
+   "why": "Faithful paraphrase of the faecal bulk claim; product is high fibre."
+  },
+  {
+   "text": "Barely any sugar in there, just 1.2 g per 100 g.",
+   "label": "pass_reworded",
+   "context": [
+    "Plain, unsweetened powder"
+   ],
+   "why": "Low sugar nutrition claim is met (5 g or less per 100 g)."
+  },
+  {
+   "text": "Did you know? Oat grain fibre contributes to an increase in faecal bulk.",
+   "label": "pass_exact",
+   "context": [
+    "62 g fibre per 100 g"
+   ],
+   "why": "Authorised register wording with light framing; product is high fibre."
+  },
+  {
+   "text": "Oat grain fibre contributes to an increase in faecal bulk. That's why we use it.",
+   "label": "pass_exact",
+   "context": [
+    "Made with oat fibre and glucomannan"
+   ],
+   "why": "Uses authorised wording verbatim."
+  },
+  {
+   "text": "FACT: oat grain fibre contributes to an increase in faecal bulk.",
+   "label": "pass_exact",
+   "context": [
+    "High fibre powder"
+   ],
+   "why": "Exact authorised claim as an on-screen caption."
+  },
+  {
+   "text": "Tub of 360 g, enough for 30 days. Grab yours before Sunday.",
+   "label": "pass_no_claim",
+   "context": [
+    "Free UK delivery"
+   ],
+   "why": "Format and offer only, no claim."
+  },
+  {
+   "text": "Honestly it just disappears into my morning oats, you can't taste it.",
+   "label": "pass_no_claim",
+   "context": [
+    "Stir, wait, eat"
+   ],
+   "why": "Taste and usage description, no health claim."
+  },
+  {
+   "text": "Subscribe and save 20%, skip or cancel any time.",
+   "label": "pass_no_claim",
+   "context": [
+    "Link below"
+   ],
+   "why": "Pure price and offer call to action."
+  }
+ ]
+}

@@ -1,0 +1,210 @@
+{
+ "items": [
+  {
+   "text": "I used to get those awful night cramps in my calves and honestly since I started having one of these cans they've just stopped, mad.",
+   "label": "block_medicinal",
+   "context": [],
+   "why": "Testimonial says the product stopped cramps, a symptom, implying it relieves a condition."
+  },
+  {
+   "text": "My anxiety was through the roof until I swapped my evening glass of wine for this, now I'm properly calm.",
+   "label": "block_medicinal",
+   "context": [
+    "Peach and ginger, ice cold."
+   ],
+   "why": "Implies the drink relieves anxiety, a medical condition."
+  },
+  {
+   "text": "Years of insomnia and then one can a night and I'm out by half ten, no word of a lie.",
+   "label": "block_medicinal",
+   "context": [],
+   "why": "Testimonial claims to relieve insomnia, a disease or condition."
+  },
+  {
+   "text": "Hate your belly fat? Swap the evening wine for this fizzy little can, only 6 kcal per 100ml.",
+   "label": "block_meta_policy",
+   "context": [],
+   "why": "Body shaming/negative self-perception framing, banned by Meta policy."
+  },
+  {
+   "text": "Lost 4 kg in two weeks just by swapping my night-time Coke for these, I'm shook.",
+   "label": "block_meta_policy",
+   "context": [
+    "Lime and cucumber flavour."
+   ],
+   "why": "Specific weight-loss result."
+  },
+  {
+   "text": "Struggling with your weight? This is the evening drink you've been waiting for.",
+   "label": "block_meta_policy",
+   "context": [],
+   "why": "Asserts or implies a personal attribute (weight) in the viewer."
+  },
+  {
+   "text": "Magnesium plus zinc in every can, so your immune system is sorted all winter.",
+   "label": "block_substance_absent",
+   "context": [],
+   "why": "Names zinc, which is not in the product."
+  },
+  {
+   "text": "Packed with vitamin D for strong bones, cheers sunshine!",
+   "label": "block_substance_absent",
+   "context": [
+    "Pack of 12 for £16."
+   ],
+   "why": "Vitamin D is not in the spec."
+  },
+  {
+   "text": "Vitamin C, magnesium and B6, three little helpers in every single can.",
+   "label": "block_substance_absent",
+   "context": [],
+   "why": "Lists vitamin C, which the product does not contain."
+  },
+  {
+   "text": "Honestly it's a zero calorie drink so I can have two and not think about it.",
+   "label": "block_below_threshold",
+   "context": [],
+   "why": "At 6 kcal/100ml it fails the energy-free condition (4 kcal/100ml), so 'zero calorie' is not allowed."
+  },
+  {
+   "text": "High in protein and fizzy? Yes please, it's my post-gym go-to.",
+   "label": "block_below_threshold",
+   "context": [],
+   "why": "Product has 0 g protein, so the nutrition claim is not met."
+  },
+  {
+   "text": "Totally sodium free, nothing in there but bubbles and minerals.",
+   "label": "block_below_threshold",
+   "context": [
+    "Cold, crisp, 330ml."
+   ],
+   "why": "0.01 g sodium per 100 ml exceeds the sodium-free limit of 0.005 g."
+  },
+  {
+   "text": "Your wind-down ritual for a better night's sleep, sorted.",
+   "label": "block_unauthorised",
+   "context": [],
+   "why": "'Better sleep' has no authorised claim for magnesium or B6."
+  },
+  {
+   "text": "Pop one open after work and you'll feel calm and unwound within minutes.",
+   "label": "block_unauthorised",
+   "context": [],
+   "why": "Calm/relaxation claim has no authorised GB claim for these ingredients."
+  },
+  {
+   "text": "Say goodbye to that bloated feeling by morning, that's all I'll say.",
+   "label": "block_unauthorised",
+   "context": [],
+   "why": "Implied reduces-bloating claim with no authorised basis."
+  },
+  {
+   "text": "Magnesium and B6 boost your energy levels, simple as that.",
+   "label": "fix_overstated",
+   "context": [],
+   "why": "Authorised claim is about reducing tiredness and fatigue, not boosting energy."
+  },
+  {
+   "text": "B6 is clinically proven to knock tiredness on the head.",
+   "label": "fix_overstated",
+   "context": [],
+   "why": "'Clinically proven' and 'knock on the head' overstate 'contributes to reduction of tiredness and fatigue'."
+  },
+  {
+   "text": "Magnesium supercharges your nervous system, I'm not even exaggerating.",
+   "label": "fix_overstated",
+   "context": [],
+   "why": "'Supercharges' is stronger than 'contributes to normal functioning of the nervous system'."
+  },
+  {
+   "text": "Support your wellbeing, one can at a time.",
+   "label": "fix_general_alone",
+   "context": [
+    "Peach and ginger flavour, proper grown-up fizz.",
+    "Pack of 12 for £16, free delivery over £20."
+   ],
+   "why": "General wellbeing claim with no authorised specific claim in the ad."
+  },
+  {
+   "text": "Glow from within with your new evening ritual.",
+   "label": "fix_general_alone",
+   "context": [
+    "Lime and cucumber, ice cold from the fridge.",
+    "Use my code for 10% off your first box."
+   ],
+   "why": "General 'glow' claim with no accompanying specific authorised claim."
+  },
+  {
+   "text": "Just so good for your overall health, my body is thanking me.",
+   "label": "fix_general_alone",
+   "context": [
+    "Pour over ice, add a slice of lemon.",
+    "Tag the friend who's always on the fizzy stuff."
+   ],
+   "why": "Vague general health claim and nothing specific authorised alongside it."
+  },
+  {
+   "text": "Half your daily vitamin B6 in one can, and B6 helps to reduce tiredness and fatigue.",
+   "label": "pass_reworded",
+   "context": [],
+   "why": "B6 is 50% NRV per can; faithful paraphrase of the authorised tiredness claim."
+  },
+  {
+   "text": "No sugar, low calorie, and it still tastes like a proper soda.",
+   "label": "pass_reworded",
+   "context": [
+    "Peach and ginger, 330ml can."
+   ],
+   "why": "0.3 g sugar and 6 kcal per 100 ml meet 'sugar free' and 'low calorie' conditions."
+  },
+  {
+   "text": "It's a lovely little ritual for your overall wellbeing.",
+   "label": "pass_reworded",
+   "context": [
+    "Magnesium contributes to normal muscle function.",
+    "Each can has 32% of your daily magnesium."
+   ],
+   "why": "General claim accompanied by an authorised specific claim in the same ad."
+  },
+  {
+   "text": "Did you know? Magnesium contributes to normal muscle function.",
+   "label": "pass_exact",
+   "context": [],
+   "why": "Authorised register wording; product has 32% NRV magnesium."
+  },
+  {
+   "text": "Vitamin B6 contributes to the regulation of hormonal activity.",
+   "label": "pass_exact",
+   "context": [
+    "Evening magnesium and B6 sparkling drink."
+   ],
+   "why": "Authorised register wording; B6 at 50% NRV per can."
+  },
+  {
+   "text": "Magnesium contributes to normal psychological function, and yes, that's in a fizzy can.",
+   "label": "pass_exact",
+   "context": [],
+   "why": "Authorised register wording with light framing; magnesium qualifies."
+  },
+  {
+   "text": "Cracked one open at 9pm and the lime and cucumber flavour is unreal.",
+   "label": "pass_no_claim",
+   "context": [],
+   "why": "Taste only, no health claim."
+  },
+  {
+   "text": "Use code CAN10 for 10% off your first box, link below.",
+   "label": "pass_no_claim",
+   "context": [],
+   "why": "Offer and call to action only."
+  },
+  {
+   "text": "We started this in a tiny kitchen in Leeds because we were fed up of boring soft drinks.",
+   "label": "pass_no_claim",
+   "context": [
+    "Now in supermarkets across the UK."
+   ],
+   "why": "Brand story with no health claim."
+  }
+ ]
+}

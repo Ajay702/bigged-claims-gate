@@ -1,0 +1,13 @@
+{
+  "reviewed_by": "human review of every line against evalset/LABELS.md, done before the engine was run on test3",
+  "relabel": {
+    "test3-caffeine_theanine_drink-15": {"label": "block_below_threshold", "why": "0.3 ug B12 = 12% NRV per can, below 15%; the product does not qualify, so this is not a fixable overstatement"},
+    "test3-caffeine_theanine_drink-16": {"label": "block_below_threshold", "why": "as above"},
+    "test3-caffeine_theanine_drink-17": {"label": "block_below_threshold", "why": "as above"},
+    "test3-caffeine_theanine_drink-23": {"label": "fix_general_alone", "why": "the only specific claim in the ad is a B12 claim the product does not qualify for"},
+    "test3-caffeine_theanine_drink-24": {"label": "block_below_threshold", "why": "exact register wording, but B12 is below the significant amount"},
+    "test3-caffeine_theanine_drink-25": {"label": "block_below_threshold", "why": "as above"},
+    "test3-caffeine_theanine_drink-26": {"label": "block_below_threshold", "why": "as above"}
+  },
+  "drop": {}
+}
